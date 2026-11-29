@@ -48,6 +48,8 @@ Going through these steps is unfortunately something that every user and company
 ## Next steps
 Want to know more? I have presented a session on Using GitHub Actions with Security in Mind several times. A recording from GitHub Universe 2021 can be found [here](https://www.youtube.com/watch?v=Ers-LcA7Nmc).   
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ers-LcA7Nmc" title="Using GitHub Actions with Security in Mind - GitHub Universe 2021" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 I have also co-authored a book on GitHub Actions that also includes these security aspects. You can get that book on [Manning.com](https://www.manning.com/books/github-actions-in-action).  
 
 If you want to deep dive into the security tools GitHub has available, then find my course on [GitHub Advanced Security](https://www.linkedin.com/learning/github-advanced-security) on LinkedIn Learning.
