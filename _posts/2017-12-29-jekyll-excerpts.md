@@ -12,6 +12,7 @@ The solution was very straightforward, but I'll include it here for future refer
 #### Index page
 In the index page, you can search the content of a post, check for specific tags and use the text between them:
 
+{% raw %}
 ``` html
 <!-- index.html -->
 <p class="post-excerpt">
@@ -24,6 +25,7 @@ In the index page, you can search the content of a post, check for specific tags
 
 </p>
 ```
+{% endraw %}
 Note: if the specified tags aren't found in the content, the first **20** words will be used.
 #### Posts
 In a post, you can now include the excerpt tags to add a specific excerpt:
