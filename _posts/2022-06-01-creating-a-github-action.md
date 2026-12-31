@@ -29,6 +29,7 @@ I work a lot with GitHub Enterprise server these days, and we have self hosted r
 ## Create a small `github-script` for it to see if this works.
 With the [github-script](https://github.com/actions/github-script) you get an authenticated GitHub client to use that can make calls to the API. Since this is an organization level API, we need to give it an access token for it to use. Since I like to use a GitHub App for that, I use that to get a token an pass it in.
 
+{% raw %}
 ``` yaml
     # example of loading a token from an GitHub App
     - name: Get Token
@@ -38,6 +39,9 @@ With the [github-script](https://github.com/actions/github-script) you get an au
             application_id: ${{ secrets.APPLICATION_ID }}
             application_private_key: ${{ secrets.APPLICATION_PRIVATE_KEY }}
 ```
+{% endraw %}
+
+##### Update December 2026: on github.com (not on Enterprise Server) you can now get this token [without storing a private key](/blog/2022/01/03/GitHub-Tokens#get-an-access-token-for-an-app-without-a-private-key), which is the better option for a workflow.
 
 Then I call the API with the client:
 ``` javascript
