@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<!-- The marketplace used to be served here and listed the actions in github.com/rajbos. Its new
+     address lists another organization, so old links go to the repository of the action instead. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub Actions Marketplace</title>
+<meta name="robots" content="noindex">
+<script>
+  var repo = new URLSearchParams(location.search).get('repo') || '';
+  // Only a plain repository name, so this page can't send visitors anywhere else
+  location.replace(/^[A-Za-z0-9_-][A-Za-z0-9._-]*$/.test(repo)
+    ? 'https://github.com/rajbos/' + repo
+    : 'https://rajbos-actions.github.io/actions-marketplace/');
+</script>
+</head>
+<body><p>The marketplace moved to <a href="https://rajbos-actions.github.io/actions-marketplace/">rajbos-actions.github.io/actions-marketplace</a>.</p></body>
+</html>
