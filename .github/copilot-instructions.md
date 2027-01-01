@@ -8,6 +8,7 @@ This is a Jekyll-based static site hosted on GitHub Pages, using the `jekyll-the
   - **New Post**: Run `.\Make.ps1 -Command new-post` to generate a new post with correct front matter.
   - **New Images**: Run `.\Make.ps1 -Command new-images` to create the daily image folder structure (`images/YYYY/YYYYMMDD`).
 - **Build**: Standard Jekyll build process (`bundle exec jekyll build/serve`).
+- **Test**: `npm test` in `_tests/` checks a built site in `_site` (see "Tests" in `README.md`). When it reports a broken link or missing metadata, fix the content, not the test.
 
 ## Content Conventions
 - **Posts**: Located in `_posts/`.
@@ -19,6 +20,7 @@ This is a Jekyll-based static site hosted on GitHub Pages, using the `jekyll-the
     title: "Title Here"
     date: YYYY-MM-DD
     tags: [Tag1, Tag2]
+    description: "Required, 150-160 characters"
     ---
     ```
 - **Images**:

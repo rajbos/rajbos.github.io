@@ -58,9 +58,43 @@ jobs:
           include-hidden-files: true
           path: _site
 
+  # A required check on main, like build: renaming either job means updating the ruleset too
+  site-tests:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: _tests
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: _tests/package-lock.json
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}
+
+      - name: Unpack the built site
+        run: mkdir ../_site && tar -xf "$RUNNER_TEMP/artifact.tar" -C ../_site
+
+      - run: npm ci
+
+      - name: Test the generated files
+        run: npm run test:content
+
+      - name: Test in a browser
+        if: ${{ !cancelled() }}
+        run: npx playwright install --only-shell chromium && npm run test:browser
+
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
+    needs: [build, site-tests]
     runs-on: ubuntu-latest
     permissions:
       pages: write
