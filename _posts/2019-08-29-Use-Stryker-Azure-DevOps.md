@@ -2,6 +2,7 @@
 layout: post
 title: "Use Stryker for .NET code in Azure DevOps"
 date: 2019-09-04
+tags: [Stryker, Mutation Testing, Azure DevOps, .NET Core]
 description: "Learn how to integrate Stryker mutation testing for .NET Core into an Azure DevOps build pipeline, configure mutation thresholds, and analyse the HTML report."
 ---
 
@@ -26,7 +27,7 @@ To check if my class setup works, I created two unit tests as an example for bot
 ![Example of unit tests for both value 'True' and 'False'](/images/2019/20190829/2019-08-29_StrykerDemo.UnitTests.png)
 
 I've already set up an Azure DevOps build to trigger on any pushes to the repo, with the default .NET Core template to restore the NuGet packages, run a Build and then run the Unit Tests:
-![](/images/2019/20190829/2019-09-04_StrykerAzureDevOps.png)
+![Azure DevOps build pipeline StrykerDemo-CI with .NET Core tasks for Restore, Build and Test](/images/2019/20190829/2019-09-04_StrykerAzureDevOps.png)
 
 The Azure DevOps build is green with the current set of tests:
 
@@ -88,6 +89,6 @@ The next step is to include the html report in you build pipeline and upload it 
 The Stryker team seems to be working on an extension for Azure DevOps to enable the build results to show an extra tab that would open that artefact file, but it seems that this is not yet ready. Keep up to date on this by watching this [repository](https://github.com/stryker-mutator/azure-devops-mutationreport-publisher).
 
 # Update
-Read more information about the setup in Azure DevOps in my follow up post [here](/blog/2019/08/29/Use-Stryker-Azure-DevOps).
+Read more information about the setup in Azure DevOps in my follow up post [here](/blog/2019/09/04/Use-Stryker-Azure-DevOps).
 
 For the final setup with all steps running in parallel in Azure DevOps you can find the end result [here](/blog/2019/10/11/Parallelizing-a-long-Stryker-Run-in-Azure-DevOps).

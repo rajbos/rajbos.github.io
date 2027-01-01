@@ -1,10 +1,15 @@
-<h1>Archive of posts from {{ page.date | date: "%Y" }}</h1>
+---
+layout: default
+---
+<h1>Posts from {{ page.date | date: "%Y" }}</h1>
 
-<ul class="posts">
+<ul class="post-list">
 {% for post in page.posts %}
   <li>
-    <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-    <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+    <time class="post-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %b %Y" }}</time>
+    <a class="post-link" href="{{ post.url }}">{{ post.title }}</a>
   </li>
 {% endfor %}
 </ul>
+
+<p><a href="/blog/">← All posts</a></p>

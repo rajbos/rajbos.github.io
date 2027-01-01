@@ -2,6 +2,7 @@
 layout: post
 title: "Azure DevOps: Update release variables across stages"
 date: 2020-04-17
+tags: [Azure DevOps, Azure Pipelines, PowerShell, REST API]
 description: "Discover how to propagate Azure DevOps release variable values across deployment stages using the REST API, with a downloadable PowerShell Task Group."
 ---
 

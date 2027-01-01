@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps Maturity Levels - Continuous Integration"
 date: 2020-12-31
+tags: [DevOps, Maturity Levels, CI/CD]
 description: "Explore the DevOps maturity levels for Continuous Integration, from a basic CI build and test automation to dependency scanning and static code analysis."
 ---
 

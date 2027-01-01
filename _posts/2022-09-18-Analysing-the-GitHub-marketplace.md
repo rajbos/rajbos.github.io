@@ -9,7 +9,7 @@ I have been a fan of GitHub Actions since the beta in the end of 2019. And the m
 ![Photo of a lightbulb on the grass](/images/2022/20220918/ashes-sitoula-UfEyDdXlRp8-unsplash.jpg)
 ##### Photo by <a href="https://unsplash.com/@awesome?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Ashes Sitoula</a> on <a href="https://unsplash.com/s/photos/bulb?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 
-I am also fascinated with the security aspects of using GitHub Actions for my workloads. My first conference session on this topic was at [NDC London in January, 2021](https://devopsjournal.io/blog/2021/2021/01/28/GitHub-Actions-NDC-London) and I have been advocating on these learnings ever since. That is why I also decided to run my usual security checks on the entire marketplace, starting with forking them so I can enable Dependabot on the forked repositories.
+I am also fascinated with the security aspects of using GitHub Actions for my workloads. My first conference session on this topic was at [NDC London in January, 2021](https://devopsjournal.io/blog/2021/01/28/GitHub-Actions-NDC-London) and I have been advocating on these learnings ever since. That is why I also decided to run my usual security checks on the entire marketplace, starting with forking them so I can enable Dependabot on the forked repositories.
 
 The Marketplace shows us almost **15 thousand** actions that are available for us to use 😱. That means there is lots of community engagement for creating these actions for us, but also lots of potential for malicious actors to create actions that can be used to compromise our systems. Do be aware that in this post I'll only be taking actions into account that have been published to the marketplace. Since any public repo with an `action.yml` in the root directory (and a bit more options) can be used inside of a workflow, there are many more actions that are available to us that are not part of this research.
 
@@ -116,7 +116,7 @@ Filtering this down to only the Node action types, this becomes a lot scarier:
 ![Screenshot of the actions filtered to the Node only actions: 2752 actions potentially vulnerable, 1986 actions not vulnerable](/images/2022/20220918/20220918_NodeActions.png)  
 That is 58% of the Node actions that have at least 1 vulnerability alert with a severity of high or critical! And all demos and docs still indicate you can just use the actions as is and only hint at the security implications of that!
 
-Want to learn how to improve your security stance fur using actions? Check out this guide I made: [GitHub Actions Maturity Levels](https://devopsjournal.io/blog/2021/2021/12/11/GitHub-Actions-Maturity-Levels).
+Want to learn how to improve your security stance fur using actions? Check out this guide I made: [GitHub Actions Maturity Levels](https://devopsjournal.io/blog/2021/12/11/GitHub-Actions-Maturity-Levels).
 
 ## Conclusion
 There is **a lot** of improvement for the actions ecosystem to be made. I would like to see GitHub take a more active role in this, by for example:

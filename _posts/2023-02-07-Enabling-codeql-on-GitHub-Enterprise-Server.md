@@ -6,7 +6,7 @@ tags: [GitHub, CodeQL, Security, GitHub Advanced Security, Advanced Security, De
 description: "Step-by-step guide to enabling CodeQL on GitHub Enterprise Server, including syncing the CodeQL bundle, setting up runners and configuring code scanning."
 ---
 
-To enable CodeQL on GitHub Enterprise Server you need to make sure you have GitHub Actions setup and running, including your own set of self-hosted runners. You can read more about that in my previous post [here](/blog/2022/10/09/Enabling-GitHub-Actions-on-Enterprise-Server).    
+To enable CodeQL on GitHub Enterprise Server you need to make sure you have GitHub Actions setup and running, including your own set of self-hosted runners. You can read more about that in my previous post [here](/blog/2022/10/08/Enabling-GitHub-Actions-on-Enterprise-Server).    
 
 From that point you can get started to enable CodeQL. Of course, you'll need to have it enabled in your license, and upload that license file to your server as well. Enabling starts at the appliance level, where you need to enable the code scanning and secret scanning features from the management console.
 

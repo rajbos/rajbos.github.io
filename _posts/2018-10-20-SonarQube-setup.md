@@ -2,6 +2,7 @@
 layout: post
 title: "SonarQube setup for Azure DevOps"
 date: 2018-10-20
+tags: [SonarQube, Azure DevOps, Azure App Service, certificates]
 description: "A practical guide to setting up SonarQube for Azure DevOps, covering certificates, JRE requirements, CSS analysis issues, and running it on Azure App Service."
 ---
 

@@ -5,7 +5,7 @@
 	
 	<body>
 		
-		<div class=""> 
+		<div class="navbar-wrap">
 			<nav class="navbar navbar-inverse navbar-fixed-top">
 				<div class="container-fluid">
 					<!-- Brand and toggle get grouped for better mobile display -->
@@ -23,15 +23,17 @@
 					<!-- Collect the nav links, forms, and other content for toggling -->
 					<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
 					<ul class="nav navbar-nav">
-						<li><a href="https://github.com/rajbos/" target="_blank">GitHub</a></li>
-						<li><a href="https://sessionize.com/RobBos/" target="_blank">Sessionize</a></li>
-						<li><a href="https://www.youtube.com/@Rob-Bos"_blank">YouTube</a></li>
-						<li><a href="{{ "/blog/tools" | absolute_url }}" target="_blank">Tools</a></li>
-						<li><a href="{{ "/blog/atom.xml" | absolute_url }}" target="_blank">RSS</a></li>
-						<li><a href="https://mailchi.mp/a94a59145fe3/rajbos_github_io" target="_blank">Subscribe</a></li>
-						<li><a href="{{ "/blog/published-books" | absolute_url }}" target="_blank">Books</a></li>
-						<li><a href="{{ "/blog/linkedin-learning" | absolute_url }}" target="_blank">Courses</a></li>
-						<li><a href="{{ "/blog/about" | absolute_url }}" target="_blank">About</a></li>
+						<li><a href="{{ "/blog/" | absolute_url }}">Archive</a></li>
+						<li><a href="{{ "/search/" | absolute_url }}">Search</a></li>
+						<li><a href="{{ "/blog/tools" | absolute_url }}">Tools</a></li>
+						<li><a href="{{ "/blog/published-books" | absolute_url }}">Books</a></li>
+						<li><a href="{{ "/blog/linkedin-learning" | absolute_url }}">Courses</a></li>
+						<li><a href="{{ "/blog/about" | absolute_url }}">About</a></li>
+						<li><a href="https://github.com/rajbos/" target="_blank" rel="noopener">GitHub</a></li>
+						<li><a href="https://sessionize.com/RobBos/" target="_blank" rel="noopener">Sessionize</a></li>
+						<li><a href="https://www.youtube.com/@Rob-Bos" target="_blank" rel="noopener">YouTube</a></li>
+						<li><a href="{{ "/feed.xml" | absolute_url }}">RSS</a></li>
+						<li><a href="https://mailchi.mp/a94a59145fe3/rajbos_github_io" target="_blank" rel="noopener">Subscribe</a></li>
 					</ul>                    
 					</div><!-- /.navbar-collapse -->
 				</div><!-- /.container-fluid -->

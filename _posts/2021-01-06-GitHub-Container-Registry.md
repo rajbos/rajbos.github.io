@@ -70,6 +70,7 @@ Using the recommended setup from [GitHub](https://docs.github.com/en/packages/gu
 ```
 
 ## Full workflow example
+{% raw %}
 ``` yaml
 name: Build and Push Docker container
 
@@ -95,6 +96,7 @@ jobs:
     - name: push to GitHub Container Registry
       run:  docker push ghcr.io/<<ACCOUNT NAME>>/<<IMAGE NAME>>:<<VERSION>>
 ```
+{% endraw %}
 
 ## Secret names
 Do note that I am using `secrets.GH_PAT` to inject the PAT token I'm using into the workflow. You cannot use `GITHUB` as a prefix for the secret name, so you need to change that. The secrets user interface doesn't tell you about that in a great way, which I have sent GitHub feedback on through the [GitHub Community](https://github.community/t/add-a-warning-or-explanation-when-saving-a-secret-with-a-wrong-name/154018).
