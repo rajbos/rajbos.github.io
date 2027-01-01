@@ -1,0 +1,17 @@
+{
+  "name": "devopsjournal-social-images",
+  "private": true,
+  "type": "module",
+  "description": "Generates the social preview images for the built site (_site). See the README in the repository root.",
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.3",
+    "node-html-parser": "9.1.0",
+    "playwright": "1.66.1"
+  }
+}

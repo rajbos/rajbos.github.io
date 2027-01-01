@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { XMLParser, XMLValidator } from 'fast-xml-parser';
 import { parse as parseHtml } from 'node-html-parser';
 import { parse as parseYaml } from 'yaml';
-import { files, ORIGIN, POSTS_DIR, read, resolvePath, urlOf } from './lib/site.js';
+import { files, ORIGIN, POSTS_DIR, read, resolvePath, SITE_DIR, urlOf } from './lib/site.js';
 
 // Also parse what is inside <pre> and <noscript>, which this parser treats as plain text by default
 const PARSE_OPTIONS = { blockTextElements: { script: true, style: true } };
@@ -120,6 +120,41 @@ test('every built post has a title, description, canonical URL and og:image', ()
     if (!/^https?:\/\/./.test(image)) problems.push(`${file}: og:image is not an absolute URL: "${image}"`);
   }
   assertNone(problems, 'Posts with incomplete metadata');
+});
+
+test('every page has a large social preview image', () => {
+  const problems = [];
+  const usedBy = new Map();
+  for (const [file, page] of pages) {
+    // Redirects and static pages do not use the layout with the meta tags
+    if (!page.querySelector('meta[property="og:title"]')) continue;
+    const images = page.querySelectorAll('meta[property="og:image"]').map((meta) => meta.getAttribute('content'));
+    if (images.length !== 1) {
+      problems.push(`${file}: ${images.length} og:image tags`);
+      continue;
+    }
+    if (metaContent(page, 'meta[name="twitter:card"]') !== 'summary_large_image') problems.push(`${file}: not a large card`);
+
+    // An image from the front matter can have any size. That it exists is covered by the link test.
+    const { pathname } = new URL(images[0], ORIGIN);
+    if (!pathname.startsWith('/images/social/')) continue;
+    if (!metaContent(page, 'meta[property="og:image:alt"]')) problems.push(`${file}: no og:image:alt`);
+    const image = resolvePath(pathname);
+    if (!image) {
+      problems.push(`${file}: ${pathname} does not exist`);
+      continue;
+    }
+    // Width and height are at a fixed place in a PNG file
+    const png = readFileSync(join(SITE_DIR, image));
+    const size = [png.readUInt32BE(16), png.readUInt32BE(20)].join('x');
+    const tags = ['width', 'height'].map((name) => metaContent(page, `meta[property="og:image:${name}"]`)).join('x');
+    if (size !== '1200x630' || tags !== size) problems.push(`${file}: image is ${size}, the tags say ${tags}`);
+    if (POST_FILE.test(file)) {
+      if (usedBy.has(image)) problems.push(`${file}: same image as ${usedBy.get(image)}`);
+      usedBy.set(image, file);
+    }
+  }
+  assertNone(problems, 'Pages without a good social preview image');
 });
 
 const isNoindex = (page) => page.querySelectorAll('meta[name="robots"]')
