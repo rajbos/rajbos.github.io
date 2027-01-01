@@ -47,7 +47,7 @@ Noticed the persona `Faebook`? I wanted a persona with my FaceBook account in it
 ### Manage people
 
 Click on 'manage people' to open a window where you can create new accounts and delete existing ones:
-![](/images/2019/20190713/20190713_03_PersonasAdmin.png)
+![Chrome manage people window with a tile per persona and the buttons Browse as Guest and Add person](/images/2019/20190713/20190713_03_PersonasAdmin.png)
 
 Notice that you can use a lot of different icons and images to link to your persona. I usually use the companies color for my customers persona and something else for personal stuff.
 
@@ -76,7 +76,7 @@ The main persona is attached to the first Chrome pin on the taskbar. When you sw
 ![Taskbar with main persona icon filled in](/images/2019/20190713/20190713_05_Taskbar2.png)
 
 Note the difference with the screenshot before, when that persona was not loaded. Notice the 6th icon here? It was empty before:
-![](/images/2019/20190713/20190713_02_Taskbar.png)
+![Windows taskbar with several Chrome persona icons, where the main persona is not loaded yet](/images/2019/20190713/20190713_02_Taskbar.png)
 
 When you try to pin that persona, it's pinned as the default process! There is no way to have that persona pinned on the taskbar. If you close that session, the icon is clear again. If you click on it **it will open the last opened persona**!
 

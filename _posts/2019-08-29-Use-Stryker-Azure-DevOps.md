@@ -27,7 +27,7 @@ To check if my class setup works, I created two unit tests as an example for bot
 ![Example of unit tests for both value 'True' and 'False'](/images/2019/20190829/2019-08-29_StrykerDemo.UnitTests.png)
 
 I've already set up an Azure DevOps build to trigger on any pushes to the repo, with the default .NET Core template to restore the NuGet packages, run a Build and then run the Unit Tests:
-![](/images/2019/20190829/2019-09-04_StrykerAzureDevOps.png)
+![Azure DevOps build pipeline StrykerDemo-CI with .NET Core tasks for Restore, Build and Test](/images/2019/20190829/2019-09-04_StrykerAzureDevOps.png)
 
 The Azure DevOps build is green with the current set of tests:
 

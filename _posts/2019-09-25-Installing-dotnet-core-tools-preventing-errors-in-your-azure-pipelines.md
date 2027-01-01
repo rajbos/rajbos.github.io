@@ -22,7 +22,7 @@ In Azure DevOps you would call the command from a .NET Core task, as I previousl
 ![Install command in Azure Pipelines](/images/2019/20190925/2019-09-25_InstallCommand.png)
 
 If you run the pipeline again, or the command locally, you get an error indicating that the tool is already installed!
-![](/images/2019/20190925/2019-09-25_InstallFails.png)
+![Pipeline log of dotnet tool install dotnet-stryker -g: the tool is already installed and the task fails with exit code 1](/images/2019/20190925/2019-09-25_InstallFails.png)
 
 This behavior seems rather odd to me: if the tool is already installed, then great. Perform a no-op (no operation) and go ahead with the next command.
 

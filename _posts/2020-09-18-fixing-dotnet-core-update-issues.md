@@ -48,7 +48,7 @@ Tool 'dotnet-ef' has multiple versions installed and cannot be updated.
 
 # Fixing the errors
 The [.NET Core tools](https://docs.microsoft.com/en-us/dotnet/core/tools/global-tools?WT.mc_id=DOP-MVP-5003719) are installed in your user folder by default. There is no centralized storage of what versions are installed, the commands will be found if they can be found in this folder. So, you can look what it contains:
-![](/images/2020/20200918/20200918_02_NET_Tools.png)
+![Terminal listing of the .dotnet/tools/.store folder: .stage, dotnet-ef, dotnet-outdated, dotnet-stryker and nukeeper](/images/2020/20200918/20200918_02_NET_Tools.png)
 
 Each tool has its own folder and in that are folders for each version.
 Since there is no centralized storage (the tools folder can be seen as storage of course), deleting the folder for the tool can be used as a first step. You can try to remove a specific version in this folder, but I decided to delete it completely.
