@@ -5,9 +5,9 @@ layout: default
 <div class="page-with-sidebar">
 
   <main class="main-content">
-    <div class="panel panel-default">
+    <div class="panel panel-default" data-pagefind-body>
       <div class=panel-heading>
-        <p class="post-meta-header">
+        <p class="post-meta-header" data-pagefind-ignore>
           <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date_to_string }}</time>
           &nbsp;·&nbsp;
           <span>{{ page.content | number_of_words | divided_by: 265 }} min read</span>
@@ -21,11 +21,11 @@ layout: default
 
         <br />
         {% if page.tags.size > 0 %}
-        <div id="tagList">      
+        <div id="tagList" data-pagefind-ignore>
               <span style="vertical-align:middle;font-weight: 600;">Tags:
               {% for tag in page.tags %}
                 <span class="btn btn-default">
-                  <a class="post-link" href="{{ site.baseurl }}/tag/{{ tag | slugify }}">{{ tag }}</a>
+                  <a class="post-link" href="/tag/{{ tag | slugify }}/">{{ tag }}</a>
                 </span>
               {% endfor %}
             </span>
@@ -33,11 +33,49 @@ layout: default
         {% endif %}
       </div>
 
-      <div class="panel-giscus">
+      {% comment %}
+        Related posts: posts sharing two or more tags first, then posts sharing one tag.
+        Posts without matching tags fall back to the most recent posts.
+      {% endcomment %}
+      {% assign strong_related = "" | split: "" %}
+      {% assign weak_related = "" | split: "" %}
+      {% assign recent_posts = "" | split: "" %}
+      {% for candidate in site.posts %}
+        {% if candidate.url == page.url %}{% continue %}{% endif %}
+        {% if recent_posts.size < 5 %}{% assign recent_posts = recent_posts | push: candidate %}{% endif %}
+        {% assign shared_tags = 0 %}
+        {% for tag in page.tags %}
+          {% if candidate.tags contains tag %}{% assign shared_tags = shared_tags | plus: 1 %}{% endif %}
+        {% endfor %}
+        {% if shared_tags >= 2 %}
+          {% assign strong_related = strong_related | push: candidate %}
+        {% elsif shared_tags == 1 %}
+          {% assign weak_related = weak_related | push: candidate %}
+        {% endif %}
+      {% endfor %}
+      {% assign related = strong_related | concat: weak_related %}
+      {% assign related_title = "Related posts" %}
+      {% if related.size == 0 %}
+        {% assign related = recent_posts %}
+        {% assign related_title = "Recent posts" %}
+      {% endif %}
+      <div class="related-posts" data-pagefind-ignore>
+        <h2>{{ related_title }}</h2>
+        <ul class="post-list">
+          {% for related_post in related limit:5 %}
+          <li>
+            <time class="post-date" datetime="{{ related_post.date | date: '%Y-%m-%d' }}">{{ related_post.date | date: "%d %b %Y" }}</time>
+            <a class="post-link" href="{{ related_post.url }}">{{ related_post.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="panel-giscus" data-pagefind-ignore>
         {% include giscus.html %}
       </div>
 
-      <div class="panel-footer">
+      <div class="panel-footer" data-pagefind-ignore>
         <!-- share on LinkedIn -->
         <div class="linkedin-share">
           <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ page.url | absolute_url }}&title=${{ page.title }}&source=${{ page.url | absolute_url }}" onclick="window.open(this.href, 'Share to LinkedIn', 'left=200,top=200,width=500,height=500,toolbar=1,resizable=0'); return false;">

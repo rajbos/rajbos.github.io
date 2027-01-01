@@ -1,0 +1,73 @@
+name: Build and deploy site
+
+# Builds the site with Jekyll 4 (so plugins such as jekyll-archives work), adds the
+# Pagefind search index and deploys the result to GitHub Pages.
+# Requires: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Build the search index
+        run: npx --yes pagefind@1.6.0 --site _site
+
+      - name: Check the generated site
+        shell: bash
+        run: |
+          # Pages that only exist when the plugins and the search index did their work
+          for FILE in index.html page2/index.html blog/index.html search/index.html \
+                      tag/github-actions/index.html 2024/index.html \
+                      sitemap.xml feed.xml robots.txt pagefind/pagefind-ui.js; do
+            if [ ! -f "_site/$FILE" ]; then
+              echo "::error::Missing _site/$FILE"
+              MISSING=1
+            fi
+          done
+          [ -z "$MISSING" ] || exit 1
+          echo "Pages: $(find _site -name '*.html' | wc -l), sitemap URLs: $(grep -c '<loc>' _site/sitemap.xml)"
+
+      # Also uploaded for pull requests, so the built site can be downloaded and reviewed
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          # keep .well-known/webfinger (Mastodon discovery)
+          include-hidden-files: true
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
