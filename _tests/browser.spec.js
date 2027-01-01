@@ -2,7 +2,7 @@
 // other requests (analytics, comments) are blocked, so nothing depends on the network.
 import { expect, test as base } from '@playwright/test';
 import { extname, join } from 'node:path';
-import { ORIGIN, resolvePath, SITE_DIR } from './lib/site.js';
+import { files, ORIGIN, resolvePath, SITE_DIR, urlOf } from './lib/site.js';
 
 // Playwright derives the content type of other files from their extension
 const contentTypes = { '.wasm': 'application/wasm', '.pagefind': 'application/octet-stream' };
@@ -72,4 +72,24 @@ test('search returns results with links that resolve', async ({ page }) => {
 
   await results.first().click();
   await expect(page.locator('.panel-body.post')).toBeVisible();
+});
+
+test('no page scrolls sideways on a phone', async ({ context }) => {
+  test.setTimeout(120_000);
+  // testing/ is an old static page without the site layout
+  const queue = [...files].filter((file) => file.endsWith('.html') && !file.startsWith('testing/'))
+    // the redirect pages for trailing slashes navigate away while they are being measured
+    .filter((file) => !/^blog\/\d{4}\/.+\/index\.html$/.test(file));
+  expect(queue.length).toBeGreaterThan(100);
+  const tooWide = [];
+  await Promise.all([1, 2, 3, 4].map(async () => {
+    const page = await context.newPage();
+    await page.setViewportSize({ width: 375, height: 800 });
+    for (let file = queue.shift(); file; file = queue.shift()) {
+      await page.goto(urlOf(file).href);
+      const width = await page.evaluate(() => document.documentElement.scrollWidth);
+      if (width > 375) tooWide.push(`${file}: ${width}px`);
+    }
+  }));
+  expect(tooWide, 'Pages wider than a 375px screen').toEqual([]);
 });
