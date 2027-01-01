@@ -159,6 +159,25 @@ test('every post is listed on /blog/', () => {
   assertNone(posts.filter(({ file }) => !listed.has(file)).map(({ file }) => file), 'Posts missing from /blog/');
 });
 
+test('no two tags share a tag page', () => {
+  // Jekyll sees "GitHub" and "github" as two tags, but builds both as /tag/github/index.html.
+  // The last one wins, and the posts of the other tag disappear from the page.
+  const tagsByPage = new Map();
+  for (const { file, page } of posts) {
+    for (const link of page.querySelectorAll('#tagList a')) {
+      const tagPage = link.getAttribute('href');
+      const tag = link.text.trim();
+      if (!tagsByPage.has(tagPage)) tagsByPage.set(tagPage, new Map());
+      const tags = tagsByPage.get(tagPage);
+      tags.set(tag, [...(tags.get(tag) ?? []), file]);
+    }
+  }
+  const problems = [...tagsByPage].filter(([, tags]) => tags.size > 1).map(([tagPage, tags]) =>
+    `${tagPage}: ${[...tags].map(([tag, used]) =>
+      `"${tag}" (${used.length === 1 ? used[0] : `${used.length} posts`})`).join(' and ')}`);
+  assertNone(problems, 'Tags that differ only in case or punctuation, use one spelling');
+});
+
 test('every tag of a post has a tag page that lists the post', () => {
   const problems = [];
   const listedOn = new Map();
