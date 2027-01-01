@@ -79,7 +79,9 @@ test('no page scrolls sideways on a phone', async ({ context }) => {
   // testing/ is an old static page without the site layout
   const queue = [...files].filter((file) => file.endsWith('.html') && !file.startsWith('testing/'))
     // the redirect pages for trailing slashes navigate away while they are being measured
-    .filter((file) => !/^blog\/\d{4}\/.+\/index\.html$/.test(file));
+    .filter((file) => !/^blog\/\d{4}\/.+\/index\.html$/.test(file))
+    // and so do the redirects for the marketplace that used to be here
+    .filter((file) => !file.startsWith('actions-marketplace/'));
   expect(queue.length).toBeGreaterThan(100);
   const tooWide = [];
   await Promise.all([1, 2, 3, 4].map(async () => {
@@ -92,4 +94,19 @@ test('no page scrolls sideways on a phone', async ({ context }) => {
     }
   }));
   expect(tooWide, 'Pages wider than a 375px screen').toEqual([]);
+});
+
+test('old marketplace links go to the repository of the action', async ({ context, page }) => {
+  const marketplace = 'https://rajbos-actions.github.io/actions-marketplace/';
+  const targets = {
+    '?repo=melos-action': 'https://github.com/rajbos/melos-action',
+    '?repo=../../evil/repo': marketplace,
+    '?repo=//evil.example': marketplace,
+    '': marketplace,
+  };
+  await context.route(/^https:\/\/(github\.com|rajbos-actions\.github\.io)\//, (route) => route.fulfill({ body: 'ok' }));
+  for (const [query, target] of Object.entries(targets)) {
+    await page.goto(`/actions-marketplace/detail.html${query}`, { waitUntil: 'commit' });
+    await page.waitForURL(target);
+  }
 });
