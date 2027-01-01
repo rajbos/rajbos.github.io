@@ -2,13 +2,10 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	{%- comment %}
-	  Keep thin or duplicate listing pages out of the index, but let crawlers follow their links:
-	  tag pages with a single post, and year pages (the same list is on /blog/).
+	  Set by _plugins/noindex_archives.rb for thin or duplicate listing pages.
+	  Crawlers can still follow their links.
 	{% endcomment %}
-	{%- assign noindex = false %}
-	{%- if page.type == 'tag' and page.posts.size < 2 %}{% assign noindex = true %}{% endif %}
-	{%- if page.type == 'year' %}{% assign noindex = true %}{% endif %}
-	{%- if noindex %}
+	{%- if page.noindex %}
 	<meta name="robots" content="noindex, follow">
 	{%- else %}
 	<meta name="robots" content="index, follow">
