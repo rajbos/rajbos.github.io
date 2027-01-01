@@ -2,3 +2,7 @@ _site/
 on-create.log
 .jekyll-metadata
 _config_dev.yml
+
+# site tests
+_tests/node_modules/
+_tests/test-results/

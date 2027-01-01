@@ -13,6 +13,8 @@ body {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     line-height: 1.6;
     color: #333;
+    /* break long words and URLs that do not fit on a narrow screen */
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -64,12 +66,13 @@ a:hover, a:focus {
 /* ============================================================
    Navbar
    ============================================================ */
-.navbar {
-    position: fixed;
+/* Sticky instead of fixed: the navbar keeps its place in the page flow, so it can wrap
+   onto a second row without covering the page heading */
+.navbar-wrap {
+    position: sticky;
     top: 0;
-    left: 0;
-    right: 0;
     z-index: 1030;
+    margin-bottom: 25px;
 }
 .navbar .container-fluid {
     display: flex;
@@ -120,6 +123,10 @@ a:hover, a:focus {
     display: block;
     padding: 15px;
     text-decoration: none;
+}
+/* Tighter links on mid-size screens, so the menu fits on one row more often */
+@media (min-width: 768px) and (max-width: 1299px) {
+    .navbar-nav > li > a { padding: 15px 8px; }
 }
 .sr-only {
     position: absolute;
@@ -233,7 +240,6 @@ body {
     background-attachment: fixed;
     background-position: center;
     background-size: cover;
-    padding-top: 75px;
     font-size: 18px;
 }
 
@@ -319,6 +325,12 @@ table {
    First cell becomes the card heading, other cells get their column name as a label
    (data-label is filled in by the script in _layouts/post.html). */
 @media (max-width: 700px) {
+    /* tables outside posts (about, courses, ...) scroll inside their own box */
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
     .post table,
     .post tbody,
     .post tr,
@@ -425,6 +437,8 @@ tr:nth-child(odd) td { background: #FEFEFE; }
 @media (max-width: 900px) {
     .page-with-sidebar {
         flex-direction: column;
+        /* flex-start would let a long code line or table stretch the post past the screen */
+        align-items: stretch;
     }
     .sidebar {
         width: 100% !important;
@@ -705,4 +719,58 @@ tr:nth-child(odd) td { background: #FEFEFE; }
 .post-meta-header time {
     font-weight: 600;
     color: #B35800;
+}
+/* ============================================================
+   Post lists (archive, tag and year pages, related posts)
+   ============================================================ */
+.post-list {
+    list-style: none;
+    padding-left: 0;
+}
+.post-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+.post-list .post-date {
+    display: inline-block;
+    min-width: 95px;
+    color: #666;
+    font-size: 14px;
+}
+.post-list-description {
+    margin: 4px 0 0;
+    color: #555;
+    font-size: 14px;
+}
+.archive-years a {
+    display: inline-block;
+    margin-right: 10px;
+}
+.tag-cloud {
+    margin: 15px 0 30px;
+}
+.related-posts {
+    padding: 0 15px 15px;
+}
+.related-posts h2 {
+    font-size: 22px;
+}
+
+/* ============================================================
+   Home page pagination
+   ============================================================ */
+.pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0 35px;
+}
+.pager-link {
+    font-weight: 700;
+}
+.pager-status {
+    color: #666;
+    font-size: 14px;
+    text-align: center;
 }

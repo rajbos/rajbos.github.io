@@ -2,6 +2,7 @@
 layout: post
 title: "VSTS Personal Access Token for an Agent: Revoke after use"
 date: 2018-08-03
+tags: [Azure DevOps, VSTS, Personal Access Tokens, Security]
 description: "Find out why you can safely revoke your VSTS Personal Access Token after registering a build agent, as the token is only needed for initial authentication."
 ---
 

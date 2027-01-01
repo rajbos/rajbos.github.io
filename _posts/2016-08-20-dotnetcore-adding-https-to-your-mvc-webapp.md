@@ -2,6 +2,7 @@
 layout: post
 title: "DotNetCore: Adding HTTPS to your MVC webapp"
 date: 2016-08-20
+tags: [.NET Core, ASP.NET, Security]
 description: "Add HTTPS support to your ASP.NET Core MVC application using custom redirect middleware that enforces HTTPS for GET requests and returns 403 for all others."
 ---
 <p>

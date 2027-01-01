@@ -2,7 +2,7 @@
 layout: post
 title: "My working / presenting from home setup"
 date: 2021-05-13
-tags: [Working from home, setup, remote, house, improvement, home]
+tags: [Working from home, Setup, remote, house, improvement, home]
 description: "A detailed look at a home office setup for remote work and presenting, covering monitors, cameras, microphones, lighting, keyboards, and standing desk choices."
 ---
 

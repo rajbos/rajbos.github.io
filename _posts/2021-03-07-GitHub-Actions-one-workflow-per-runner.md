@@ -2,7 +2,7 @@
 layout: post
 title: "GitHub Actions & Security: Best practices - One workflow per runner"
 date: 2021-03-07
-tags: [GitHub, GitHub Actions, Security, Securely, Best Practices, runner, workflow]
+tags: [GitHub, GitHub Actions, Security, Securely, Best Practices, Runner, Workflow]
 description: "Learn why GitHub Actions runners should never be reused across workflows, as shared runners enable data theft, cache poisoning, and availability attacks."
 ---
 

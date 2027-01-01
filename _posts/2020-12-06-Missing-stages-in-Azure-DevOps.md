@@ -2,6 +2,7 @@
 layout: post
 title: "Missing stages in Azure DevOps YAML Pipelines"
 date: 2020-12-06
+tags: [Azure DevOps, Azure Pipelines]
 description: "Find out why Azure DevOps YAML pipeline environment approvals block the entire pipeline and how wrapping deployment jobs inside stages is the correct fix."
 ---
 
@@ -83,7 +84,7 @@ stages:
 ```
 
 Now, the pipeline overview actually shows the correct number of stages:
-![](/images/2020/20201206/20201206_06_CorrectStagesDisplayed.png)
+![Pipeline runs overview where the latest run now shows three stages and the older runs only one](/images/2020/20201206/20201206_06_CorrectStagesDisplayed.png)
 
 And the approval works as planned:
 ![Approvals only blocking the right stage](/images/2020/20201206/20201206_07_ApprovalsTheRightWay.png)

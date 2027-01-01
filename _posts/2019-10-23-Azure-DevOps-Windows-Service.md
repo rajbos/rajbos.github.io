@@ -2,6 +2,7 @@
 layout: post
 title: "Deploy Windows Service using Azure DevOps"
 date: 2019-10-23
+tags: [Azure DevOps, Windows, Continuous Deployment]
 description: "Deploy a Windows Service to a remote machine using Azure DevOps with the Manage Remote Windows Service extension, covering WinRM setup and known caveats."
 ---
 

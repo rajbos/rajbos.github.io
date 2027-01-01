@@ -2,6 +2,7 @@
 layout: post
 title: "SonarQube analysis on a Java project - fixing error 'Project was never analyzed'"
 date: 2019-10-07
+tags: [SonarQube, Azure DevOps]
 description: "Fix the SonarQube error 'Project was never analyzed' for a Java project in Azure DevOps by setting the Maven groupId as part of the SonarQube project key."
 ---
 

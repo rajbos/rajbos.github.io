@@ -31,7 +31,7 @@ Looking back at blogging in 2023, I wrote 12 blogposts and shared my lessons lea
 For me the ones I looked at this year that stand out are:
 - [GitHub Advanced Security on Azure DevOps](/blog/2023/05/23/GitHub-Advanced-Security-Azure-DevOps) - I'm a fan of Advanced Security, so this functionality becoming available for Azure DevOps is a big win for me. 
 - [How to write to the GITHUB_STEP_SUMMARY](/blog/2023/06/08/GITHUB_STEP_SUMMARY) - Very helpful to have a mental image of the moving parts. Instead of looking at the sparse GitHub docs for this, I refer to my own post almost quarterly at the moment.
-- [GitHub container based action cleanup](/blog/2023/06/21/GitHub-Container-Action-Cleanup) - I'm a fan of container based actions, but it can be a bit tricky to clean up after yourself in a container based action.
+- [GitHub container based action cleanup](/blog/2023/06/21/GitHub-container-based-Action-cleanup) - I'm a fan of container based actions, but it can be a bit tricky to clean up after yourself in a container based action.
 - [Get alerts from GitHub Advanced Security for Azure DevOps](/blog/2023/09/02/Get-alerts-from-GHAzDo) - In the past months I created an extension for Azure DevOps to show [alert information](https://marketplace.visualstudio.com/items?itemName=RobBos.GHAzDoWidget) in your dashboards, as I was missing that information in the default functionality. This post explains how I you can get those alerts from the REST API yourself (written when the docs were not avaiable yet).
 
 ## Website stats 📈

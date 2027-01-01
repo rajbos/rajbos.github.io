@@ -2,7 +2,7 @@
 layout: post
 title: "GitHubs magic files"
 date: 2021-11-26
-tags: [GitHub, magic, files, configuration, pull request templates, issue forms templates, dependabot configuration, GitHub Copilot]
+tags: [GitHub, magic, files, Configuration, pull request templates, issue forms templates, dependabot configuration, GitHub Copilot]
 description: "A reference guide to GitHub magic configuration files, covering filenames, locations, and purpose from CODEOWNERS and dependabot.yml to action.yml and more."
 ---
 

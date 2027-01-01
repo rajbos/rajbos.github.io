@@ -2,6 +2,7 @@
 layout: post
 title: "Missing wiki repo in Azure DevOps"
 date: 2020-07-14
+tags: [Azure DevOps, Azure Repos]
 description: "Discover how to access the hidden Azure DevOps wiki Git repository to configure branch policies by crafting a direct URL when the Repos UI doesn't show it."
 ---
 
@@ -51,14 +52,14 @@ Even the dropdown or extra button (the three dots) doesn't some more information
 Azure DevOps has an awesome REST API you can use to automate almost everything in Azure DevOps, so let's see what it returns.
 
 If you update the URL in your browser, you can test the API with normal GET request without setting up to much stuff. Go to `https://dev.azure.com/raj-bos/Demo/_apis/git/repositories` (so _organization_/_project_/_apis/git/repositories) and you get a list of repositories.  
-![](/images/2020/20200714/20200714_05_API_ReposCall.png)
+![JSON response of the git repositories API call with one repository, Demo, and a count of 1](/images/2020/20200714/20200714_05_API_ReposCall.png)
 
 ##### Note this does not include the wiki repo, only the default empty repo with the same name as the project.
 
 ### Include Hidden repositories
 If you include the query string `includeHidden=True` as can be found in the [API docs](https://docs.microsoft.com/en-us/rest/api/azure/devops/git/repositories/list?view=azure-devops-rest-5.1&WT.mc_id=DOP-MVP-5003719), you see that the wiki repo is visible:
 
-![](/images/2020/20200714/20200714_06_API_ReposCall_Hidden.png)
+![JSON response of the same call with includeHidden=True, now also returning Demo.wiki, count 2](/images/2020/20200714/20200714_06_API_ReposCall_Hidden.png)
 
 Conclusion: it is a repo, but a hidden one!
 
