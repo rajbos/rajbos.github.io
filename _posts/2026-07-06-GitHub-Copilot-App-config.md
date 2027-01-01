@@ -2,7 +2,8 @@
 layout: post
 title: "Reverse-engineering `.github/github-app.yml` in the GitHub Copilot app"
 date: 2026-07-06
-tags: [github, copilot, yaml, reverse-engineering]
+tags: [GitHub, GitHub Copilot, yaml, reverse-engineering]
+description: "What I could confirm about the .github/github-app.yml config file in the GitHub Copilot app, what the settings UI shows, and which parts are still a guess."
 ---
 
 The new GitHub Copilot app appears to support a repo-level config file at `.github/github-app.yml`, but public documentation is still very sparse.
