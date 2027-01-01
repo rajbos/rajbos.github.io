@@ -23,6 +23,9 @@ This is a Jekyll-based static site hosted on GitHub Pages, using the `jekyll-the
     description: "Required, 150-160 characters"
     ---
     ```
+  - **Related posts**: Link to one to three related posts of this blog in the text, when they really fit: `{{ "/blog/2026/03/13/running-mcp-servers-securely" | absolute_url }}`. Use the date from the front matter of that post, and descriptive anchor text.
+  - **Tags**: At least one is required. Reuse the spelling of existing tags.
+  - **Preview image**: Generated from the title and date. Only set `image:` in the front matter, with the path of an image file, to use another one.
 - **Images**:
   - Store in `images/YYYY/YYYYMMDD/`.
   - Reference using absolute paths: `/images/YYYY/YYYYMMDD/filename.png`.

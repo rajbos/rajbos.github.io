@@ -82,6 +82,9 @@ jobs:
         working-directory: _tests
     steps:
       - uses: actions/checkout@v7
+        with:
+          # For a pull request this is the merge commit and the base branch it is compared with
+          fetch-depth: 2
 
       - uses: actions/setup-node@v7
         with:
@@ -101,6 +104,14 @@ jobs:
 
       - name: Test the generated files
         run: npm run test:content
+
+      - name: Warn about new posts
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        # bash also fails the step when git fails (pipefail)
+        shell: bash
+        run: |
+          git diff -z --name-only --no-renames --diff-filter=A HEAD^1 HEAD -- ':(top)_posts' |
+            xargs -0 --no-run-if-empty node new-post-warnings.js
 
       - name: Test in a browser
         if: ${{ !cancelled() }}
