@@ -122,12 +122,14 @@ test('every built post has a title, description, canonical URL and og:image', ()
   assertNone(problems, 'Posts with incomplete metadata');
 });
 
+const isNoindex = (page) => page.querySelectorAll('meta[name="robots"]')
+  .some((meta) => /noindex|none/i.test(meta.getAttribute('content')));
+
 test('no post is marked noindex', () => {
-  assertNone(posts.filter(({ page }) => page.querySelectorAll('meta[name="robots"]')
-    .some((meta) => /noindex|none/i.test(meta.getAttribute('content')))).map(({ file }) => file), 'Posts marked noindex');
+  assertNone(posts.filter(({ page }) => isNoindex(page)).map(({ file }) => file), 'Posts marked noindex');
 });
 
-test('sitemap.xml is well-formed and lists only existing pages, including every post', () => {
+test('sitemap.xml is well-formed and lists only existing, indexable pages, including every post', () => {
   const xml = read('sitemap.xml');
   assert.equal(XMLValidator.validate(xml), true);
   const urls = new XMLParser({ isArray: (name) => name === 'url' }).parse(xml).urlset.url.map((url) => url.loc);
@@ -135,6 +137,7 @@ test('sitemap.xml is well-formed and lists only existing pages, including every 
 
   const listed = new Set(urls.map((url) => target(url, 'index.html')));
   assertNone(posts.filter(({ file }) => !listed.has(file)).map(({ file }) => file), 'Posts missing from the sitemap');
+  assertNone([...listed].filter((file) => pages.has(file) && isNoindex(pages.get(file))), 'Sitemap pages marked noindex');
 });
 
 test('feed.xml is well-formed and links to existing posts', () => {
