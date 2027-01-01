@@ -103,6 +103,12 @@ test('every post has a title and a description in its front matter', () => {
     'Posts without a description (add one of 150-160 characters to the front matter)');
 });
 
+test('every post has at least one tag in its front matter', () => {
+  // Jekyll accepts a list, or a string with the tags separated by spaces
+  assertNone(sources.filter(({ data }) => ![data.tags ?? []].flat().some((tag) => String(tag ?? '').trim())).map(({ name }) => name),
+    'Posts without tags (add them to the front matter, and reuse the tags of related posts)');
+});
+
 test('every built post has a title, description, canonical URL and og:image', () => {
   const problems = [];
   for (const { file, page } of posts) {

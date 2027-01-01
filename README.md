@@ -19,6 +19,8 @@ npm run generate
 
 The tests in [`_tests`](_tests) check the built site: internal links and images, post metadata, the social preview images, the sitemap and feed, the archive and tag pages, plus a browser smoke test for the home page, a post and search, and a check that no page scrolls sideways on a phone. They run on every pull request in the `site-tests` job of [pages.yml](.github/workflows/pages.yml), and the site is only deployed when they pass. External links are not checked.
 
+For posts that are new in a pull request, the job also shows warnings when the description is not 150-160 characters long, or when the text has no link to another post. Those don't block the merge.
+
 To run them locally you need Node 22 or newer and a built site in `_site`. Every run of the workflow uploads its build, so you can download one instead of installing Ruby. Use the run for the commit you have checked out, because the tests compare the build with the files in `_posts`:
 
 ```

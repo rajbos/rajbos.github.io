@@ -39,9 +39,11 @@ This site is a personal DevOps journal. Posts should read like Rob wrote them: f
 ## Repo conventions
 
 - Post filename: `_posts/YYYY-MM-DD-title.md`
-- Front matter: `layout: post`, `title`, `date`, `tags`
+- Front matter: `layout: post`, `title`, `date`, `tags` (at least one, reuse existing spelling), `description` (150-160 characters)
 - Images live in `images/YYYY/YYYYMMDD/` and are referenced from the image root with forward slashes: `/images/2025/20251220/20251220_01_AgentTaskPanel.png`
 - Internal links use the `absolute_url` filter: `{{ "/blog/about" | absolute_url }}`
+- Link to one to three related posts of this blog in the text, when they really fit. Search `_posts/` for them, and use the date from the front matter of that post in the URL.
+- The social preview image is generated. Only set `image:` to use another image file.
 
 ## Trope self-review
 
