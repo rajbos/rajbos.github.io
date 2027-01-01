@@ -64,6 +64,7 @@ In this example, all rows will be added to the summary, and as long as the conte
 A full example of creating the header array with hardcoded cells, and then adding the rows from an array of objects can be seen below. Here I have an array stored as output in a previous step, so I read that file and map it (as string values!) to an array containing the rows.
 The next step is to join the two arrays (header + summary) and pass that to the addTable method.
 
+{% raw %}
 ``` yaml
 - name: Show information in the GITHUB_STEP_SUMMARY
     uses: actions/github-script@v6
@@ -72,6 +73,7 @@ The next step is to join the two arrays (header + summary) and pass that to the 
     with: 
     script: see below in other markup for better readability
 ```
+{% endraw %}
 
 ``` typescript
         const fs = require('fs')

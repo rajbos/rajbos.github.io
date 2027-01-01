@@ -139,6 +139,7 @@ You can then review the vulnerability listed and check the recommendation.
 ### Container scanning
 Since the Actions can also be run as a container, we need to check those dependencies as well. That means scanning the container from the image setting in the [action.yaml](https://docs.github.com/en/actions/creating-actions/creating-a-docker-container-action#creating-an-action-metadata-file). This setting can also refer to a Dockerfile in the root of the repository:
 
+{% raw %}
 ``` yaml
 # action.yml
 name: 'Hello World'
@@ -157,6 +158,7 @@ runs:
   args:
     - ${{ inputs.who-to-greet }}
 ```
+{% endraw %}
 
 Scanning the containers can be done by using something like [Trivy](https://github.com/aquasecurity/trivy) or [Anchore](https://github.com/anchore/anchore-engine).
 
