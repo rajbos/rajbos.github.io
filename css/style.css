@@ -13,6 +13,8 @@ body {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     line-height: 1.6;
     color: #333;
+    /* break long words and URLs that do not fit on a narrow screen */
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -323,6 +325,12 @@ table {
    First cell becomes the card heading, other cells get their column name as a label
    (data-label is filled in by the script in _layouts/post.html). */
 @media (max-width: 700px) {
+    /* tables outside posts (about, courses, ...) scroll inside their own box */
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
     .post table,
     .post tbody,
     .post tr,
@@ -429,6 +437,8 @@ tr:nth-child(odd) td { background: #FEFEFE; }
 @media (max-width: 900px) {
     .page-with-sidebar {
         flex-direction: column;
+        /* flex-start would let a long code line or table stretch the post past the screen */
+        align-items: stretch;
     }
     .sidebar {
         width: 100% !important;
