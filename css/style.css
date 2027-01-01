@@ -64,12 +64,13 @@ a:hover, a:focus {
 /* ============================================================
    Navbar
    ============================================================ */
-.navbar {
-    position: fixed;
+/* Sticky instead of fixed: the navbar keeps its place in the page flow, so it can wrap
+   onto a second row without covering the page heading */
+.navbar-wrap {
+    position: sticky;
     top: 0;
-    left: 0;
-    right: 0;
     z-index: 1030;
+    margin-bottom: 25px;
 }
 .navbar .container-fluid {
     display: flex;
@@ -120,6 +121,10 @@ a:hover, a:focus {
     display: block;
     padding: 15px;
     text-decoration: none;
+}
+/* Tighter links on mid-size screens, so the menu fits on one row more often */
+@media (min-width: 768px) and (max-width: 1299px) {
+    .navbar-nav > li > a { padding: 15px 8px; }
 }
 .sr-only {
     position: absolute;
@@ -233,7 +238,6 @@ body {
     background-attachment: fixed;
     background-position: center;
     background-size: cover;
-    padding-top: 75px;
     font-size: 18px;
 }
 
