@@ -3,6 +3,7 @@ layout: post
 title: "AI Engineering Fluency: tracking your AI coding habits"
 date: 2026-05-15
 tags: [AI, GitHub Copilot, VS Code, Extensions, Developer Tools]
+description: "AI Engineering Fluency is an extension that reads your local AI editor logs to show token usage, model choice, prompt habits and environmental footprint."
 ---
 
 I've been building an extension that gives you insights into your AI usage when coding — how many tokens you consume, which models you prefer, how you structure your prompts, and what your environmental footprint looks like. It's called [AI Engineering Fluency](https://github.com/rajbos/ai-engineering-fluency) and I recorded a [walkthrough video](https://www.youtube.com/watch?v=Odm3wNursCY) showing what it does.

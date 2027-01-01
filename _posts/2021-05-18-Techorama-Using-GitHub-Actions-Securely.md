@@ -16,7 +16,7 @@ I think the sessions have been recorded, but will only be shared with the attend
 
 # Slide deck
 I you want to look up some things from the slides or visit one of the many links in there, you can look at the slide deck here:
-[here](/slides/2021/20210518%20GitHub%20Actions%20security%20Techorama.pdf).
+[here](/slides/20210518%20GitHub%20Actions%20security%20Techorama.pdf).
 
 # Question: Running SAST tools on pull requests from forks
 Full question: Secrets are not shared with forks and Action runs from forks cannot use secrets from your repo. How do you run SAST (SonarCloud) on pull requests from forks?

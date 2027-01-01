@@ -3,6 +3,7 @@ layout: post
 title: "Setup an internal GitHub Actions Marketplace"
 date: 2021-10-14
 tags: [GitHub, GitHub Actions, Marketplace, Governance, Internal, Security]
+description: "How I set up an internal GitHub Actions marketplace: fork or mirror the actions you trust, review updates, and let your engineers find the approved ones."
 ---
 
 One of the best practices of using GitHub Actions is to [fork the actions](/blog/2021/02/06/GitHub-Actions-Forking-Repositories) that you want to use to your internal actions organization. I often use `organizationname-actions` for that, just like I am doing for my own personal setup here: [rajbos-actions](https://github.com/rajbos-actions). For an enterprise, a separate mirror can also be a better fit than a fork, depending on how you want to manage versions and visibility.

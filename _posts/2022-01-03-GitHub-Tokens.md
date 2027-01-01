@@ -32,7 +32,7 @@ You can use the PAT to do **anything** the user account that created them can do
 ## The downsides of Personal Access Tokens
 This token can actually do `anything` the user can do, but for **`anything`** the user has access to! If the user has access to repos, organizations or enterprises that have internal/private repos, the PAT has access to it! The only thing you can do is limit the scope it has, but not organizations or repos. (note: this is planned on the [roadmap](https://github.com/github/roadmap/issues/184) and very needed).
 
-Because of this, using a PAT poses a big security risk. Do not hand them out to any random [action](/blog/2021/2021/02/06/GitHub-Actions) in your workflows: if they store the PAT somewhere, they can read all your private repos (and more!). I recommend to stay away from using PATs if you can help it.
+Because of this, using a PAT poses a big security risk. Do not hand them out to any random [action](/blog/2021/02/06/GitHub-Actions) in your workflows: if they store the PAT somewhere, they can read all your private repos (and more!). I recommend to stay away from using PATs if you can help it.
 
 Additionally, they are linked to a user, so when that user leaves the company (and the user account is disabled): all automations using their PAT will stop working!
 
@@ -95,7 +95,7 @@ GitHub Apps are great for automating things: they have more access then the GITH
 
 There are some downsides as well:
 * 'Only 100 apps' per organization on github.com (so public repos or GitHub Enterprise Cloud: GHEC).
-* Only minimal options to automate the setup of the apps themselves: you can use a [manifest](/blog/2021/2021/12/27/GitHub-App-from-manifest) to create them, but installing them on repositories (even the ones you own), is not possible with an API.
+* Only minimal options to automate the setup of the apps themselves: you can use a [manifest](/blog/2021/12/27/GitHub-App-from-manifest) to create them, but installing them on repositories (even the ones you own), is not possible with an API.
 * Little to no support on external tools: most of them want to have the token and cannot generate that token from the AppId and the private key, so you need to do that yourself (and be aware of the 1 hour expiration!).
 
 ## Some things I have used GitHub Apps for:
