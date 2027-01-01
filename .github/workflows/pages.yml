@@ -51,8 +51,8 @@ jobs:
           [ -z "$MISSING" ] || exit 1
           echo "Pages: $(find _site -name '*.html' | wc -l), sitemap URLs: $(grep -c '<loc>' _site/sitemap.xml)"
 
+      # Also uploaded for pull requests, so the built site can be downloaded and reviewed
       - uses: actions/upload-pages-artifact@v5
-        if: github.event_name != 'pull_request'
         with:
           path: _site
 
