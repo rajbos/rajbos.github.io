@@ -84,7 +84,7 @@ stages:
 ```
 
 Now, the pipeline overview actually shows the correct number of stages:
-![](/images/2020/20201206/20201206_06_CorrectStagesDisplayed.png)
+![Pipeline runs overview where the latest run now shows three stages and the older runs only one](/images/2020/20201206/20201206_06_CorrectStagesDisplayed.png)
 
 And the approval works as planned:
 ![Approvals only blocking the right stage](/images/2020/20201206/20201206_07_ApprovalsTheRightWay.png)

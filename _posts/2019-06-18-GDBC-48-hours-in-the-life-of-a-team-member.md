@@ -44,7 +44,7 @@ On Thursday we had an extra call: around 24 hours before the event would start, 
 
 ## Firewall rules for challenge
 To handle the firewall rules changes I've spend the rest of the evening with [Jakob](https://twitter.com/jakobehn) testing and updating all the SQL servers that we had provisioned so that the challenge could work.
-![](/images/2019/20190618/2019-06-18_03_FlakyConnections.png)
+![Slack message at 1:15 AM with the SQL server firewall rules, and a later reply that a Stockholm team tested fine](/images/2019/20190618/2019-06-18_03_FlakyConnections.png)
 
 ## More teams needed!
 During the day an organizer checked their setup and asked us for more teams! They checked the participants registrations, did the calculations and where worried they would not have enough resources to place everybody in the group size they had in mind. Only other options was making the team bigger. We had been discussing that we would communicate a stop on any changes, but decided to help this organizer out. We communicated the stop on changes a couple of minutes later to prevent us from scrambling at the last minute with changes.
@@ -72,7 +72,7 @@ My oldest son (9 years old) had a presentation to give at his school and he want
 
 During the first checks my youngest son (4 years old) woke up and I tried to get him back to sleep. He needed a hug an a stuffed animal to keep him company.
 
-![](/images/2019/20190618/2019-06-18_00_SRE.png)
+![Private Slack channel gdbc2019-sre being created with the SRE team members added and a Teams bridge link pinned](/images/2019/20190618/2019-06-18_00_SRE.png)
 
 ## 11 PM: Christchurch New Zealand starts the event!
 There was a venue in Christchurch that would start the event officially and we decided to be online for them to see if everything was running as expected and offer help if needed. They had to go through the keynote presentations first, select the teams and then start logging in to the challenges website with their account we created.
@@ -123,13 +123,13 @@ We later found out his reaction about speaking in front of 10.000 attendees:
 ![Response Niall Murphy: Wow.](/images/2019/20190618/2019-06-18_15.png)
 
 ## We kept monitoring during the keynote:
-![](/images/2019/20190618/2019-06-18_12.jpg)
+![Two team members in Xpirit shirts looking at a laptop on a bar counter during the keynote](/images/2019/20190618/2019-06-18_12.jpg)
 ##### Image courtesy by Jesse Houwing, find more [here](https://photos.google.com/share/AF1QipPseUvWsleanD5I5-CHhIOfy5XEUdW8qVwMTPtoUhJ9VDbBvfgzch1rKIqNhiQYBg?key=SlNkclJGTWo3MEVpcmNPb2E1SURhTXVzS01IZkFB)
 
 ## And during the rest of the day
-![](/images/2019/20190618/2019-06-18_13.jpg)
+![Two team members next to a large screen showing the Application Insights Live Metrics Stream](/images/2019/20190618/2019-06-18_13.jpg)
 ##### Image courtesy by Jesse Houwing, find more [here](https://photos.google.com/share/AF1QipPseUvWsleanD5I5-CHhIOfy5XEUdW8qVwMTPtoUhJ9VDbBvfgzch1rKIqNhiQYBg?key=SlNkclJGTWo3MEVpcmNPb2E1SURhTXVzS01IZkFB)
-![](/images/2019/20190618/2019-06-18_14.jpg)
+![Desk with three laptops and monitors showing dashboards and a world map of the participating venues](/images/2019/20190618/2019-06-18_14.jpg)
 ##### Image courtesy by Jesse Houwing, find more [here](https://photos.google.com/share/AF1QipPseUvWsleanD5I5-CHhIOfy5XEUdW8qVwMTPtoUhJ9VDbBvfgzch1rKIqNhiQYBg?key=SlNkclJGTWo3MEVpcmNPb2E1SURhTXVzS01IZkFB)
 
 ## Closing off in Hilversum with part of the team

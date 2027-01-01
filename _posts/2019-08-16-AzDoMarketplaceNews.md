@@ -47,7 +47,7 @@ Starting in Visual Studio with File --> New --> .NET Core Console Application af
 
 In the [first commit](https://github.com/rajbos/azure-devops-marketplace-extension-news/commit/16fc389e6f86ad822dc0d42b326e7f4fb45446fd) you can see the thinking process and coding style that I use when building a MVP (minimal viable product).
 
-![](/images/2019/20190816/20190816_02_FirstRealCommit.png)
+![GitHub commit titled First working version, seems to missing some results, with 5 changed files and 300 additions](/images/2019/20190816/20190816_02_FirstRealCommit.png)
 
 Everything is still in the Program class with a lot of to-do's in it. Some data classes like `ExtensionDataResult.cs` are separated and just filled with the awesome Visual Studio feature "Paste JSON as Classes".
 

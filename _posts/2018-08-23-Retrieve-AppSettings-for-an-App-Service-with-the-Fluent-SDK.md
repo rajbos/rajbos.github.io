@@ -9,7 +9,7 @@ description: "Learn how to correctly retrieve AppSettings from an Azure App Serv
 I am using the [Azure Fluent SDK](https://azure.microsoft.com/en-us/blog/simpler-azure-management-libraries-for-net/?WT.mc_id=AZ-MVP-5003719) to retrieve information about the Azure setup and I wanted to retrieve the AppSettings from an App Service (or function app, or logic app). The simple solution didn't work and 
 searching around didn't reveal any information about it. Finding something that did work (initial testing with a different service principle didn't change the results), so here we are...
 
-![](/images/2018/20180823/2018_08_23_Research.jpg)
+![Long-exposure photo of swirling light trails in a city street at night](/images/2018/20180823/2018_08_23_Research.jpg)
 ###### Photo by [Osman Rana on Unsplash](https://unsplash.com/)
 
 ## Expected simple solution

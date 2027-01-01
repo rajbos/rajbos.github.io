@@ -12,7 +12,7 @@ In this blog I wanted to show how you can do this, both by using the Azure Porta
 
 ## Architecture
 To get [Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview?WT.mc_id=AZ-MVP-5003719) to send in the changes that we need to see, I use this architecture:
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_Architecture.png)
+![Diagram: the Activity log exports to an Event hub, which triggers a Function](/images/2019/20190121/2019_01_21_Azure_Monitor_Architecture.png)
 
 ## Steps
 To configure Azure Monitor to send all activities into an EventHub and then into our Function, you'll need to execute several steps.
@@ -25,32 +25,32 @@ To configure Azure Monitor to send all activities into an EventHub and then into
 How to do this manually via the Azure Portal is described below.
 
 ### Create a new event hub to send the Activity Log to:
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_CreateEventHub.png)
+![Create Namespace blade for Event Hubs with name, Basic pricing tier, subscription, resource group and location filled in](/images/2019/20190121/2019_01_21_Azure_Monitor_CreateEventHub.png)
 The default setting of 1 throughput unit is enough for this setup, as mentioned by Microsoft's documentation.
 
 ### Create the export of the Activity Log
 
 Go to Activity Log, hit the `export` button:
 
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_Activity_log_Configuration.png)
+![Azure Monitor with arrows from the Monitor icon to Activity log and on to the Export to Event Hub button](/images/2019/20190121/2019_01_21_Azure_Monitor_Activity_log_Configuration.png)
 
  **PICK ALL REGIONS!!** Most activities we want to see are GLOBAL and those would be missed otherwise.
 
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_LinkEventHubToActivityLogExport.png)
+![Export activity log blade with Export to an event hub checked, next to the event hub namespace and policy selection](/images/2019/20190121/2019_01_21_Azure_Monitor_LinkEventHubToActivityLogExport.png)
 
 ## Configure the event hub to send the messages to the Azure Function
 Choose the EventHub entity you picked for the Azure Monitor to export the activities to:
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_EventHubChooseHub.png)
+![Event Hubs namespace listing one active event hub named insights-operational-logs](/images/2019/20190121/2019_01_21_Azure_Monitor_EventHubChooseHub.png)
 
 You can add a consumer group to it, named '$default` by default.
 
 ### Get the Access Policy
 Go to `Shared Access Policies` and create a policy. We only need to have the `Listen` rights so we can listen to incoming events.
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_EventHubAccessPolicy.png)
+![Shared access policies of the event hub with a Listen-only SAS policy and its connection strings circled](/images/2019/20190121/2019_01_21_Azure_Monitor_EventHubAccessPolicy.png)
 
 Copy either on of the `Connection strings` and configure the Azure Function host with it:
 
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_AzureFunctionEventHub.png)
+![Application settings of the Function App with the EventHubConnectionAppSetting value highlighted](/images/2019/20190121/2019_01_21_Azure_Monitor_AzureFunctionEventHub.png)
 
 No need to restart the function app: the platform does that for you.
 
@@ -116,7 +116,7 @@ You could get one of two results:
 
 1. No profile set for this subscription: `[]`
 2. There already is a profile for this subscription:
-![](/images/2019/20190121/2019_01_21_Azure_Monitor_AzureMonitorExportProfile.png)
+![Output of az monitor log-profiles list with the categories, subscription id, locations and serviceBusRuleId highlighted](/images/2019/20190121/2019_01_21_Azure_Monitor_AzureMonitorExportProfile.png)
 
 If there already is a profile, carefully read through the results to see if it contains everything we need.
 *Note*: there can only be one profile per subscription. If there is only one subscription with a profile and that is set to export to the correct EventHub, that is fine.

@@ -9,7 +9,7 @@ description: "See how VSTS CI/CD pipelines automated validation and deployment o
 ## Global DevOps BootCamp
 In June 2018 I was part of the team behind [Global DevOps BootCamp](https://www.globaldevopsbootcamp.com/) (or GDBC in short). The goal of the boot camp is to create a world wide event where everyone could get a taste of DevOps on the Microsoft Stack. It is an amazing combination between getting your hands dirty and sharing experience and knowledge around VSTS, Azure, DevOps with other community members. This years edition was great, with 75 registered venues worldwide and 8.000 registered attendees! The feedback we've got was wonderful: a true community event where everybody was asking for more!
 
-![](/images/2018/20180902/2018_08_31_Unsplash.jpg)
+![Five people fist-bumping above a desk full of laptops and phones](/images/2018/20180902/2018_08_31_Unsplash.jpg)
 #### Photo by [rawpixel on Unsplash](https://unsplash.com/)
 
 ## Challenges
@@ -56,7 +56,7 @@ The unique link couldn't be guessed, to prevent anyone from cheating.
 
 After this pipeline completed, the whole team could check the end result inside of VSTS, by checking the setup for the test team.  
 
-![](/images/2018/20180902/2018_08_31_TestTeamWorkItems.png)
+![Azure DevOps backlog of a test team with three features and the product backlog items of the first challenge](/images/2018/20180902/2018_08_31_TestTeamWorkItems.png)
 
 These pipelines helped the team find issues early on, so we could make sure the quality would be where we wanted it to be.
 

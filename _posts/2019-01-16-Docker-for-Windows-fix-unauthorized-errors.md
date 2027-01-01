@@ -30,10 +30,10 @@ Since it tells you the call back to the docker registry is not authorized, you t
 # Logging in again
 If I run `docker login`, it shows me the currently logged in user, which I did via the login interface after the installation:
 
-![](/images/2019/20190116/2019_01_16_Docker_For_Windows_Login.png)
+![Docker Hub sign in window of Docker for Windows, filled in with an e-mail address as Docker ID](/images/2019/20190116/2019_01_16_Docker_For_Windows_Login.png)
 Notice that I am using my e-mail address here. The login is just fine:
 
-![](/images/2019/20190116/2019_01_16_Docker_for_Windows_Email_Logged_In.png)
+![Docker Desktop menu showing the e-mail address followed by Sign out](/images/2019/20190116/2019_01_16_Docker_for_Windows_Email_Logged_In.png)
 
 Still, calling `docker run hello-world` gives me the same error:
 <!-- markdown-link-check-disable -->
@@ -51,7 +51,7 @@ After testing all sorts of stuff, reinstalling Docker (reboots required) and sea
 # Fixing it
 Switching to use the **username** in Docker will switch the login for the session, and all of a sudden it just works!
 
-![](/images/2019/20190116/2019_01_16_Docker_for_windows_logged_in_user.png)
+![Docker Desktop menu showing the username robbos followed by Sign out](/images/2019/20190116/2019_01_16_Docker_for_windows_logged_in_user.png)
 Very odd that docker does accept both for the login here, while the e-mail address is not working. Somebody probably enabled that for the web front-end and didn't test the CLI.
 
 Maybe someone else will find this post when hitting the same issue and it saves them a lot of time!

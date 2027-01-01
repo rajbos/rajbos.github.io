@@ -45,7 +45,7 @@ This is the table of the different amount of included premium requests per plan:
 
 To protect yourself or your users, you can configure a [budget](https://docs.github.com/en/billing/managing-your-billing/preventing-overspending) for premium requests in your user/organization settings. The default is $0.00, but you can set it to any amount you want. If you reach this budget, then all premium requests will be blocked until the next month.
 
-![](/images/2025/20250617/20250618_CopilotBudget.png)
+![GitHub budget form with SKU-level budget selected, product Copilot and SKU Copilot Premium Request](/images/2025/20250617/20250618_CopilotBudget.png)
 
 This is now finally available inside of the new Coding Agent session panel as well: 
 ![Screenshot showing that coding agent ran for 14 minutes and consumed 54 premium request](/images/2025/20250617/20250618_CodingAgent.png)  
