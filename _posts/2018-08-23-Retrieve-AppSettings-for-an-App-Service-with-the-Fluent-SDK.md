@@ -2,6 +2,7 @@
 layout: post
 title: "Retrieving AppSettings for an App Service with the Fluent SDK"
 date: 2018-08-23
+tags: [Azure, Azure App Service]
 description: "Learn how to correctly retrieve AppSettings from an Azure App Service using the Fluent SDK by using WebSiteManagementClient instead of SiteConfig properties."
 ---
 

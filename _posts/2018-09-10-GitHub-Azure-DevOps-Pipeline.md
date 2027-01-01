@@ -2,6 +2,7 @@
 layout: post
 title: "Azure DevOps Pipeline for GitHub Open Source Projects"
 date: 2018-09-10
+tags: [Azure DevOps, Azure Pipelines, GitHub, Open Source, CI/CD]
 description: "Walk through setting up a free Azure DevOps Pipeline for a GitHub open source project, including YAML configuration, status badges, and email notifications."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps Maturity Levels"
 date: 2020-12-31
+tags: [DevOps, Maturity Levels]
 description: "Get an overview of the DevOps maturity stages teams progress through, from source control and CI/CD pipelines to monitoring, observability, and feature flags."
 ---
 

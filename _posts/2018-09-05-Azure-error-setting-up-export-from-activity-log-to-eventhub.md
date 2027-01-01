@@ -2,6 +2,7 @@
 layout: post
 title: "Azure error setting up export from Activity Log to Event Hub"
 date: 2018-09-05
+tags: [Azure, Azure Monitor]
 description: "Find out how to fix the silent error when exporting Azure Activity Log to an Event Hub by registering the missing microsoft.insights resource provider."
 ---
 

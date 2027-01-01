@@ -2,6 +2,7 @@
 layout: post
 title: "Using Azure CLI with PowerShell: error handling explained"
 date: 2019-07-12
+tags: [Azure, Azure CLI, PowerShell, Azure Pipelines]
 description: "Learn to handle Azure CLI errors in PowerShell by converting JSON output and using the automatic variable $? to detect command failures in Azure Pipelines."
 ---
 

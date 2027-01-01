@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps and Telemetry: Insights into your application"
 date: 2018-02-23
+tags: [DevOps, Azure, Application Insights, Monitoring]
 description: "Discover how to build DevOps telemetry for an Azure SaaS application using Application Insights, table storage logging, and operational dashboards for the team."
 ---
 

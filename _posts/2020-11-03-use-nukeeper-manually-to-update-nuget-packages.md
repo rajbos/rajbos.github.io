@@ -2,6 +2,7 @@
 layout: post
 title: "Use NuKeeper 'manually' to update NuGet packages"
 date: 2020-11-03
+tags: [NuGet, PowerShell]
 description: "Learn how to use NuKeeper manually via PowerShell to check for NuGet updates, create a new branch, and open a Pull Request on a private GitLab instance."
 ---
 

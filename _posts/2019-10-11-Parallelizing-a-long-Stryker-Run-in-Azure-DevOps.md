@@ -2,6 +2,7 @@
 layout: post
 title: "Parallelizing a long Stryker Run in Azure DevOps"
 date: 2019-10-11
+tags: [Stryker, Mutation Testing, Azure DevOps, Azure Pipelines]
 description: "See how to parallelize Stryker mutation testing across a large .NET solution in Azure DevOps by splitting projects into separate jobs and merging results."
 ---
 

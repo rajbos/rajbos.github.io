@@ -2,6 +2,7 @@
 layout: post
 title: "Using a self signed certificate on a SonarQube server with VSTS/TFS"
 date: 2018-08-12
+tags: [SonarQube, Azure DevOps, VSTS, certificates, self signed]
 description: "Explore the challenges of using a self-signed certificate on a SonarQube server with VSTS build tasks, including Java and Node.js certificate trust issues."
 ---
 

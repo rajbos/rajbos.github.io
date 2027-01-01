@@ -2,6 +2,7 @@
 layout: post
 title: "Azure SQL Database Firewall"
 date: 2020-02-12
+tags: [Azure, Azure SQL, Security]
 description: "Explore the difference between server-level and database-level firewall rules in Azure SQL Database, and learn how to manage database-level rules using T-SQL."
 ---
 

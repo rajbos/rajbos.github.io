@@ -2,6 +2,7 @@
 layout: post
 title: "SonarQube setup on Azure App Service"
 date: 2019-04-29
+tags: [SonarQube, Azure, Azure App Service]
 description: "Set up SonarQube on Azure App Service with ARM template, configure Azure SQL with contained users, enable Azure AD authentication, and block anonymous access."
 ---
 

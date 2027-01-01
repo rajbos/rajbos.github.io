@@ -2,6 +2,7 @@
 layout: post
 title: "Visual Studio 2015 update 1 - Service update 1"
 date: 2016-01-03
+tags: [Visual Studio]
 description: "Visual Studio 2015 Update 1 received a service update that fixes a critical error related to T4MVC; find the knowledge base article and download link here."
 ---
 

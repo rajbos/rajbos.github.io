@@ -2,6 +2,7 @@
 layout: post
 title: "Docker for Windows: fix unauthorized errors"
 date: 2019-01-16
+tags: [Docker, Windows]
 description: "Solve the Docker for Windows unauthorized error when running docker commands by switching from your email address to your Docker Hub username for login."
 ---
 

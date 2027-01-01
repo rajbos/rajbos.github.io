@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps Maturity Levels - Source control"
 date: 2020-12-31
+tags: [DevOps, Maturity Levels, Git]
 description: "Learn why Git-based source control is essential for DevOps maturity, how distributed version control protects your code, and how to get your team started."
 ---
 

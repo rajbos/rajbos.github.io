@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps Principles series - Recording setup "
 date: 2019-07-10
+tags: [DevOps, Video]
 description: "Explore the recording setup for a DevOps Principles video series, covering PowerPoint screen recording, Streamlabs OBS, microphone selection, and lighting tips."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "Azure DevOps Marketplace News - Or Imposter Syndrome for developers?"
 date: 2019-08-16
+tags: [Azure DevOps, Marketplace, .NET Core, Azure Pipelines]
 description: "Follow the development journey of an Azure DevOps marketplace news bot, a .NET Core C# tool that monitors extensions and tweets updates via Azure Pipelines."
 ---
 

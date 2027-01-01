@@ -2,6 +2,7 @@
 layout: post
 title: "ADAL error in Azure DevOps API interaction"
 date: 2020-08-07
+tags: [Azure DevOps, Azure Active Directory, REST API]
 description: "Understand why the Azure DevOps REST API throws an ADAL error about an expired AAD refresh token when a service account hasn't been active for 90 days."
 ---
 

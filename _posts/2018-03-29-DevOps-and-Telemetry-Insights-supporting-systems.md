@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps and Telemetry: Supporting systems"
 date: 2018-03-22
+tags: [DevOps, Azure, Application Insights, Monitoring]
 description: "Learn how to monitor Azure supporting systems including App Service, SQL Database, and Blob Storage using Application Insights and built-in Azure metrics."
 ---
 

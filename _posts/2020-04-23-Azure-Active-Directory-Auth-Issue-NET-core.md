@@ -2,6 +2,7 @@
 layout: post
 title: "Azure Active Directory Authentication Issue with .NET Core"
 date: 2020-04-23
+tags: [Azure, Azure Active Directory, .NET Core]
 description: "Find out how to resolve the Azure Active Directory error AADSTS50011 by exactly matching the reply URL in .NET Core OpenIdConnect middleware settings."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "GDBC: Azure learnings from running at scale"
 date: 2019-06-23
+tags: [GDBC, Azure, Azure App Service]
 description: "Discover the Azure scaling challenges encountered while provisioning 1340 App Services and SQL databases for Global DevOps Bootcamp 2019 across 4 subscriptions."
 ---
 

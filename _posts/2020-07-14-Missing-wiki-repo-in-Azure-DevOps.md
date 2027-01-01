@@ -2,6 +2,7 @@
 layout: post
 title: "Missing wiki repo in Azure DevOps"
 date: 2020-07-14
+tags: [Azure DevOps, Azure Repos]
 description: "Discover how to access the hidden Azure DevOps wiki Git repository to configure branch policies by crafting a direct URL when the Repos UI doesn't show it."
 ---
 

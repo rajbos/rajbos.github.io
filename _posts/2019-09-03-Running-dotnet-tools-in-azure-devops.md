@@ -2,6 +2,7 @@
 layout: post
 title: "Running .NET Core tools in Azure DevOps"
 date: 2019-09-03
+tags: [Azure DevOps, Azure Pipelines, .NET Core]
 description: "Learn how to install and run .NET Core local tools in Azure DevOps pipelines, including how to create a dotnet tool manifest and execute custom commands."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "Fixing GitHub Pages Syntax Highlighting"
 date: 2019-07-12
+tags: [Jekyll, GitHub Pages, Blog]
 description: "Fix syntax highlighting on a Jekyll GitHub Pages blog by configuring the rouge highlighter in _config.yml and adding a CSS file to your head.html include."
 ---
 
