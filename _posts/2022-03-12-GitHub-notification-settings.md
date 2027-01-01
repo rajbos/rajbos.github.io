@@ -32,7 +32,7 @@ These settings define the medium used for notifying you: email, or through the U
 ![Notification settings - Participating and watching](/images/2022/20220312/20220312_02.png)  
 
 ### Dependabot alerts
-With this setting the places where the notifications from Dependabot alerts ('you have a vulnerable dependency') are visible. You can then still configure it to also send you an email:
+With this setting the places where the notifications from [Dependabot alerts](/blog/2023/10/07/Dependabot-alert-triaging) ('you have a vulnerable dependency') are visible. You can then still configure it to also send you an email:
 * when the vulnerability alert is created
 * and / or once a week as a digest
 

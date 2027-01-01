@@ -44,7 +44,7 @@ The issue with using both, is that you are pulling in arbitrary code from the in
 ### Why is this first level so bad?
 As I said, the methods above always use a version of the action as is. The branching method uses whatever was pushed last to that branch. So even if you have just reviewed it and start using it, a newer version might just have been pushed to that branch. This happens **without you knowing of** it at all! Anything can happen between you reviewing it and you using it. A vulnerability in a package the action is using might be found, or the maintainer decides to export all environment variables to their own server. Or maybe even the maintainer hands over the code to a third party so they can do the maintenance. You never know, but might be using an action in production that is not what you intended.
 
-For version pinning the same principle applies: you might even pin a specific version, say v2.1.4 and think you're now safe: you are not! The version of a release comes from a [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging). Git tags can be reused! They are flexible by design, so the maintainer can tag code and push that as v2.1.4. Then, even months later decide to add some code, maybe introduce a vulnerability and reuse the same tag! Then the runner will download the version of the repository **as it is with that tag** linked to it and you are running code in your workflow that you never intended.
+For version pinning the same principle applies: you might even pin a specific version, say v2.1.4 and think you're now safe: you are not! The version of a release comes from a [git tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging). [Git tags can be reused](/blog/2022/10/19/How-GitHub-Actions-versioning-works)! They are flexible by design, so the maintainer can tag code and push that as v2.1.4. Then, even months later decide to add some code, maybe introduce a vulnerability and reuse the same tag! Then the runner will download the version of the repository **as it is with that tag** linked to it and you are running code in your workflow that you never intended.
 
 ## 2) Review the source code and trust the publisher / action
 The first step in being better at using actions in a secure way is to review the source code: know what the action will be doing on your behalf! The repo is open source, so go to the repo:
@@ -162,5 +162,7 @@ The last maturity level is setting up a good governance process to add actions t
 
 # Summary
 The eight maturity levels is something that each action user hopefully goes through when they are told about the risks of using actions out of the box. For more insights on using actions with security in mind you can watch my [GitHub Universe session](/blog/2021/10/27/GitHub-Universe-Session) on this exact topic.
+
+I later wrote about [really keeping your GitHub Actions usage secure](/blog/2025/03/16/Really-keepingyour-GitHub-Actions-usage-secure).
 
 I'd love to hear where you are on the maturity scale and how you intent to improve you security: let me know on Twitter or LinkedIn!

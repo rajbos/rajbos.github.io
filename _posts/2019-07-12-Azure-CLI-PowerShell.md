@@ -124,3 +124,5 @@ output=$(az account show | jq '.')
 
 subscriptionId=$(echo $output | jq -r '.id')
 ```
+
+I also wrote about [updating Azure CLI extensions](/blog/2020/01/09/Update-Azure-CLI-extension) and made a [Bash cheat-sheet for PowerShell devs](/blog/2021/04/11/Bash-Cheat-sheet-for-PowerShell-devs).

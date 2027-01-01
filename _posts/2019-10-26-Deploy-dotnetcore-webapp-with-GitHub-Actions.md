@@ -81,7 +81,7 @@ Just adding this step in the yaml file ran the workflow again and indicated a wa
 To bad this warning doesn't include a link to the correct repository. Luckily the name of the action is also its path after GitHub.com: [https://github.com/azure/webapps-deploy](https://github.com/azure/webapps-deploy). Scrolling through the repository shows even more example yaml files to use! For .NET Core the example can be found [here](https://wikipedia.org/wiki/Linkrot).
 ##### Do note that this also adds a publish step: I forgot that one initially!
 
-By now my mail application has caught up as well: on each failed run, GitHub sends you an email message to make sure you know something is not right 😄.
+By now my mail application has caught up as well: on each failed run, [GitHub sends you an email message](/blog/2022/03/12/GitHub-notification-settings) to make sure you know something is not right 😄.
 ##### Do note you can change that behavior on your profiles [settings](https://github.com/settings/notifications), but not on a per project basis.
 ![Failed run email message](/images/2019/20191026/08_Failed_run_email_message.png)
 
@@ -136,3 +136,5 @@ To be really sure, the files now exist in the Kudu editor:
 There you go, a complete example of setting up your first GitHub Actions Workflow for pushing a .NET Core application into an Azure App Service. The set of actions I used also has options for deploying to a deployment slot as well, witch makes it complete! If this is the first time you use yaml, this can look a bit daunting, but after reading what is happening, I figured everything out as well!
 
 Next up is seeing if we can parameterize this yaml file and deploy to different web applications (for example `staging`) with the same template. That's something for another time!
+
+I also wrote about [using a private runner to deploy to IIS with GitHub Actions](/blog/2020/11/24/github-actions-with-private-runner-iis).

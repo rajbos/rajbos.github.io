@@ -22,7 +22,7 @@ The live dashboard is available with my own OSS data at [devex-metrics.github.io
 ## AI Engineering Fluency
 **Repo:** [rajbos/ai-engineering-fluency](https://github.com/rajbos/ai-engineering-fluency)
 
-Previously known as the "GitHub Copilot Token Tracker", AI Engineering Fluency helps you track your AI token usage and fluency score across a lof of different AI coding tool out there: VS Code + GitHub Copilot, JetBrains IDEs, Visual Studio, Claude Code, Gemini CLI, Cursor, Continue, and more. All data is read from **local session logs** — nothing leaves your machine unless you explicitly opt in.
+Previously known as the "GitHub Copilot Token Tracker", AI Engineering Fluency [helps you track your AI token usage and fluency score](/blog/2026/05/15/ai-engineering-fluency-extension) across a lof of different AI coding tool out there: VS Code + GitHub Copilot, JetBrains IDEs, Visual Studio, Claude Code, Gemini CLI, Cursor, Continue, and more. All data is read from **local session logs** — nothing leaves your machine unless you explicitly opt in.
 
 The extension shows near real-time token usage in the status bar alongside a fluency score dashboard. There's also a JetBrains plugin, a Visual Studio extension, and a CLI (`npx @rajbos/ai-engineering-fluency stats`) for headless environments. Teams who want to aggregate data across engineers can spin up the self-hosted sharing server — a Docker + SQLite container that authenticates via GitHub sessions, with no Azure account required.
 
@@ -40,7 +40,7 @@ It's a React frontend backed by an Azure Functions API and Azure Table Storage, 
 ## devops-actions Organisation
 **Org:** [github.com/devops-actions](https://github.com/devops-actions)
 
-The devops-actions organisation groups a set of GitHub Actions I've built for common CI/CD automation tasks. All actions follow supply-chain security best practices and are tracked with OpenSSF Scorecards.
+The devops-actions organisation groups a set of GitHub Actions I've built for common CI/CD automation tasks. All actions follow supply-chain security best practices and are tracked with [OpenSSF Scorecards](/blog/2022/12/08/Adding-OSSF-scorecard-action-to-your-repo).
 
 | Action | Dependents | What it does |
 |---|---:|---|

@@ -66,3 +66,5 @@ $USER = New-Object -TypeName System.Management.Automation.PSCredential -Argument
 # Entering the session, after that you can for example use $env:computername to see where that session is opened.
 Enter-PSSession -ComputerName 127.0.0.1 -Credential $USER
 ```
+
+I also wrote about [deploying a Windows Service with Azure DevOps](/blog/2019/10/23/Azure-DevOps-Windows-Service).

@@ -58,3 +58,5 @@ If you want to skip configuring this for every repo, you can also leave the repo
     git config --global --add http.https://$userName@dev.azure.com/$organization/_git/.extraHeader "AUTHORIZATION: Basic $B64Pat"
 ```
 Note that this is specific for the **organization** you are using.
+
+I also wrote about [revoking the Personal Access Token of an agent after use](/blog/2018/08/03/VSTS-Personal-Access-Token-Agent-revoke-after-use).

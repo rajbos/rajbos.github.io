@@ -74,3 +74,5 @@ There was a noticeable bump for the period EMEA region was live:
 All in all, I think we managed to keep the leaderboard and the webhooks in the air without our users noticing much of these issues. Great to see what a team can do when the have control over their entire pipeline, even into production!
 
 That's why we need to keep repeating the message: empower your teams!
+
+I also wrote about [the pipelines we used for the GDBC challenges](/blog/2018/09/02/GDBC-DevOps-Pipelines).

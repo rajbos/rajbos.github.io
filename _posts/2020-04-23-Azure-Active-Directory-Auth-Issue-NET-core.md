@@ -24,3 +24,5 @@ I my case, we where using OpenIdConnect middleware that listens on a specific ur
 In the image below you can find the place where we configure this callback path (we load it from the configuration here). Do note that the middleware doesn't want the root path here, so `/signin-microsoft` will do the trick in this case.
 
 ![Configuration settings in .NET Core](/images/2020/20200423/20200423_03_NET_Core_Settings.png)
+
+I also wrote about [an ADAL error when calling the Azure DevOps API](/blog/2020/08/07/ADAL-error-Azure-DevOps).

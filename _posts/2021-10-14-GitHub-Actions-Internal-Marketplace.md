@@ -186,7 +186,7 @@ With the setup from [actions-marketplace](https://github.com/rajbos/actions-mark
 ## Setup the Marketplace
 The marketplace repo has been setup with three main components:
 
-1. Gathering the available actions repositories in an organization
+1. [Gathering the available actions repositories in an organization](/blog/2021/12/04/github-actions-marketplace)
 1. Gather the **used** actions from an organization
 1. Host the marketplace with GitHub Actions to display the info from the previous steps
 

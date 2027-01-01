@@ -9,7 +9,7 @@ description: "Discover how to access the hidden Azure DevOps wiki Git repository
 Today someone in the Azure DevOps Club [slack](https://teamservices.club/) asked a question about finding the repo from the default wiki in Azure DevOps.
 This used to be available if you knew what to do, so you could clone the repo and add pages programmatically for example.
 Weirdly enough, we couldn't find how to get the repo to be visual so we could use it.
-In this case, the person asking the question wanted to add branch policies on the wiki repo so they can enforce Pull Requests on incoming changes.
+In this case, the person asking the question wanted to add [branch policies](/blog/2020/01/21/Azure-Repos-Policy-Settings-Issue) on the wiki repo so they can enforce Pull Requests on incoming changes.
 Of course, I was intrigued and started to search: this functionality was always there before, so surely this will still be available?
 
 ![Picture of a dog (Pugg) with 'stress'](/images/2020/20200714/matthew-henry-2Ts5HnA67k8-unsplash.jpg)

@@ -63,3 +63,5 @@ Some of the topics explained are:
 * Shift Left
 
 I try to keep them as short as possible.
+
+I later wrote about [my setup for working and presenting from home](/blog/2021/05/13/home-setup).

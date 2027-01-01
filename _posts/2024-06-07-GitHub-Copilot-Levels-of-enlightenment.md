@@ -12,7 +12,7 @@ An overview of these level of enlightenment can be seen in this image:
 ![Overview of all videos in one image, listing out the video names](/images/2024/20240607/20240607_1_Overview.png)  
 
 # Overview
-Learn about my journey using GitHub Copilot over the last year and a half. Each video in this series shows one of my lessons learned in those "aha" moments and how it helped me getting more value out of it. 
+Learn about [my journey using GitHub Copilot](/blog/2023/04/24/how-Copilot-helps-me-in-my-daily-work) over the last year and a half. Each video in this series shows one of my lessons learned in those "aha" moments and how it helped me getting more value out of it. 
 
 Follow along and pick something up that helps you getting to the next level of enlightenment!
 
@@ -38,7 +38,7 @@ In this video I show you to stop caring (to much) about typos in your prompt. To
 
 ## 6. Use the chat
 
-In this video I talk about using the Chat functionality to your benefit: instead of relying on suggestions while you are typing most of the time, I have switched to use the Chat for most of the things, as that will get me faster results so I can focus on what I want to do, instead of creating the right syntax. View the video on [YouTube](https://youtu.be/iSPN97vtNzU).
+In this video I talk about [using the Chat functionality to your benefit](/blog/2024/06/19/GitHub-Copilot-Chat-Power-User): instead of relying on suggestions while you are typing most of the time, I have switched to use the Chat for most of the things, as that will get me faster results so I can focus on what I want to do, instead of creating the right syntax. View the video on [YouTube](https://youtu.be/iSPN97vtNzU).
 
 ## 7. #file is your biggest friend
 

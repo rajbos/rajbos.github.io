@@ -13,3 +13,5 @@ missing on my current method ([WithKnown](https://withknown.com/)), like RSS and
 So far I like the easy setup (like: no installation whatsoever!) and the fact that it uses Jekyll to generate static pages.
 
 I started with the excelent guide of [Jonathan MCGlone](http://jmcglone.com/guides/github-pages/).
+
+I also wrote about [using excerpts in Jekyll](/blog/2017/12/29/jekyll-excerpts) and [fixing the syntax highlighting on GitHub Pages](/blog/2019/07/12/Github-Pages-Syntax-Highlighting).

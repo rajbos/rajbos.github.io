@@ -6,7 +6,7 @@ tags: [GitHub, GitHub Actions, PowerShell, Typescript, Convert, Conversion]
 description: "Explore the learnings from converting a GitHub Action from PowerShell to TypeScript, covering strict types, ESLint, ncc compilation, and local testing."
 ---
 
-I am an avid PowerShell user and have been using it for a while now. Together with C# it is my main development experience these days. That is why I created my first GitHub Actions in PowerShell. Using PowerShell in you actions is possible by running the scripts in a container with PowerShell installed.
+I am an avid PowerShell user and have been using it for a while now. Together with C# it is my main development experience these days. That is why I created my first GitHub Actions in PowerShell. Using PowerShell in you actions is possible by [running the scripts in a container with PowerShell installed](/blog/2021/09/12/GitHub-Actions-container-with-powershell).
 
 I wanted to create the same workflow in Typescript but am not that versed in the language. Together with finding the running in a container somewhat cumbersome (it takes time to pull the image and testing locally needs an extra script). I also found running in a container poses an extra step to use it in a GitHub Enterprise Environment (you probably need to mirror the image internally).
 

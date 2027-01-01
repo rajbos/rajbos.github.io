@@ -127,6 +127,8 @@ There is **a lot** of improvement for the actions ecosystem to be made. I would 
 - Add API's to not only the marketplace, but also Dependabot
 Of course, as maintainers of actions we are also in this together! It's our responsibility to make sure our actions are secure and that we keep them up to date. I hope this post will help you understand why to do that!
 
+I also wrote about [what secret scanning found in these action repositories](/blog/2023/01/22/Making-the-case-for-secret-scanning).
+
 ## Appendix
 Maybe I can write a scanner action that looks at this information somehow. and inject that into the [load used actions](https://github.com/marketplace/actions/load-used-actions) action that I created.
 

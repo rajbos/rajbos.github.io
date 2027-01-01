@@ -74,3 +74,5 @@ Now you can run the update again. You can specify a version if you want to or le
 ``` powershell
 > dotnet tool update --global dotnet-ef --version 3.1.8
 ```
+
+I also wrote about [using the EntityFramework Core tooling with .NET Standard](/blog/2020/04/23/EntityFramework-Core-NET-Standard-Migrations).

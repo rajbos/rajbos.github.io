@@ -36,7 +36,7 @@ The resulting local setup:
 
 ## Discovery and governance concerns
 
-Next to the runtime security concerns (dependencies, hosting multiple instances, and even local installation issues if the ecosystem is not installed), there is also a discovery and governance problem: how do developers know which MCP servers they can use in your organization? How do you ensure they only use approved servers that meet your security standards? A central registry of approved MCP servers, integrated with developer tools, can help solve this.
+Next to the runtime security concerns (dependencies, hosting multiple instances, and even local installation issues if the ecosystem is not installed), there is also a discovery and [governance problem](/blog/2026/05/01/Copilot-extension-governance-concerns): how do developers know which MCP servers they can use in your organization? How do you ensure they only use approved servers that meet your security standards? A central registry of approved MCP servers, integrated with developer tools, can help solve this.
 
 This part can be covered by hosting your own MCP Registry: a catalog of approved MCP servers that developers can discover and connect to. [Azure API Center](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-mcp-usage/configure-mcp-registry#option-2-using-azure-api-center-as-an-mcp-registry) provides this capability with an enterprise-grade MCP server registry integrated with VS Code and GitHub Copilot, or you can build and host your own, with an example available here [github.com/rajbos/mcp-registry-demo](https://github.com/rajbos/mcp-registry-demo).
 
@@ -128,7 +128,7 @@ So this does not work for these two use cases:
 - Local MCP servers that require per-user auth: this gateway cannot inject different credentials for each user session.
 
 This blocks setting up this flow for MCP servers like:
-- GitHub MCP server (`api.githubcopilot.com/mcp/`), which uses GitHub OAuth or a Personal Access Token (which should not be used anyway if possible)
+- GitHub MCP server (`api.githubcopilot.com/mcp/`), which uses GitHub OAuth or a [Personal Access Token](/blog/2022/01/03/GitHub-Tokens) (which should not be used anyway if possible)
 - Context7 MCP server, which needs an Personal Access Token for each user to connect to the Context7 service
 
 ## The Azure API Management (APIM) approach

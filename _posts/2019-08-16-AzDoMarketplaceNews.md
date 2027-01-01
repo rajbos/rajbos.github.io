@@ -104,7 +104,7 @@ I started with the default ASP.NET core web template. That uses the flag `Publis
 
 ![Azure Build Pipeline overview](/images/2019/20190816/20190816_06_AzureDevOpsBuild.png)
 
-Later on I found out that the release cannot handle the normal .NET core DLL that is generated instead of a .NET executable: the .NET core tasks do not support executing the dll with the .NET `run` command: it wants the .NET core project folder to first build and then run the solution. I had to work around it by publishing a full .NET core app targeting the Windows platform. That way I have an executable that I can trigger with a PowerShell task.
+Later on I found out that the release cannot handle the normal .NET core DLL that is generated instead of a .NET executable: the .NET core tasks do not support executing the dll with the .NET `run` command: it wants the .NET core project folder to first build and then run the solution. I had to work around it by [publishing a full .NET core app](/blog/2019/08/17/AzureDevOps-Run-NET-Core) targeting the Windows platform. That way I have an executable that I can trigger with a PowerShell task.
 
 ## Release or run pipeline
 The release just consists of extracting the build artefact, overwriting the application settings with an [Azure DevOps Extension](https://marketplace.visualstudio.com/items?itemName=sergeyzwezdin.magic-chunks).

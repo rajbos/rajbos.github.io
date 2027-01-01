@@ -66,7 +66,7 @@ The `onPermissionRequest` handler in the `joinSession()` call replaces the stand
 The discovery paths are what make this a fleet-wide concern:
 
 1. **Project-scoped**: `.github/extensions/` is committed to the repo. Cloning the repo means the extensions are live the next time any developer opens a CLI session in that directory. No `install` step. No opt-in. The moment the CLI opens the project, it forks whatever `.mjs` files are in that folder.
-2. **User-scoped**: `~/.copilot/extensions/` applies to every repo on the developer's machine. An extension installed once here runs against every project that developer ever opens in the Copilot CLI, with no per-project awareness or consent.
+2. **User-scoped**: `~/.copilot/extensions/` applies to every repo on the developer's machine. An extension installed once here [runs against every project that developer ever opens](/blog/2026/05/08/Copilot-mishap) in the Copilot CLI, with no per-project awareness or consent.
 
 Project extensions shadow user extensions on name collision, and the load order across extensions is not guaranteed — combined with a [known bug](https://github.com/github/copilot-cli/issues/2076) where multiple extensions registering hooks results in only the last-loaded extension's hooks actually firing, this creates silent behavior that is hard to audit even locally.
 
@@ -188,6 +188,8 @@ Two patterns make the policy easier to bypass than it looks:
 Even worse: clone the extension repo from github.com, build it, and just use the compiled VSIX file in VS Code!
 
 So the practical state is: you can get a meaningful slice of governance for Copilot in the supported IDEs and the Copilot CLI if you set up the registry, and almost no governance for the Copilot cloud agent or for the non-Copilot clients on the same laptop (Cursor, Claude Code, Codex, Gemini CLI, and friends), all of which can reach the same internal systems. So we are not there yet, but at least a step in the right direction. 
+
+I also wrote about [running MCP servers securely](/blog/2026/03/13/running-mcp-servers-securely).
 
 ## VS Code extensions and the registry split
 

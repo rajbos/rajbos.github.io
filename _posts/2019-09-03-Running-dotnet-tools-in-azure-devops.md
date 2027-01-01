@@ -18,7 +18,7 @@ To actually install the tool (locally) through the .NET Core tasks you need to r
 
 Do note that the `custom command` to run is just `tool` and the parameter input gets the name of the action and the tool.
 
-In this case I am installing [Stryker](https://stryker-mutator.io/stryker-net/) to start with mutation testing.
+In this case I am installing [Stryker](https://stryker-mutator.io/stryker-net/) to [start with mutation testing](/blog/2019/09/04/Use-Stryker-Azure-DevOps).
 
 ### Error: 'Cannot find any manifests file'
 Just running the installation in the work folder will give the error below. .NET Core wants a config file for local tools. Find more information about that [here](/blog/2019/09/03/fixing-error-.NET-core-dotnet-new-tool-manifest).
@@ -40,3 +40,5 @@ dotnet new tool-manifest
 After setting up a manifest and the installation itself, you can now run the .NET Core tool itself by using a custom command again:
 
 ![Running the .NET Core tool in Azure DevOps](/images/2019/20190903/20190903_ToolRun.png)
+
+I also wrote about [preventing errors when the .NET Core tool is already installed](/blog/2019/09/25/Installing-dotnet-core-tools-preventing-errors-in-your-azure-pipelines).

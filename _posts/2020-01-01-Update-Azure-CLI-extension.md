@@ -33,3 +33,5 @@ You can then update the extension with the following command.
 
 ### Updating the Azure CLI itself
  Do note, that you cannot update the CLI itself by using any commands for it. You need to download and install the latest version from [Microsoft](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest&WT.mc_id=AZ-MVP-5003719).
+
+I also wrote about [error handling when you use the Azure CLI with PowerShell](/blog/2019/07/12/Azure-CLI-PowerShell).

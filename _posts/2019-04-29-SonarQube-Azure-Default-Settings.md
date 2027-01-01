@@ -103,3 +103,5 @@ If you don't want to show the state of your projects to the entire world, don't 
 You can find it under Administration:
 
 ![SonarQube Administration, General Settings, Security with Force user authentication switched on](/images/2019/20190429/2019-05-04SecureSonarQubeServer.png)
+
+I also wrote about [changing the default branch name in SonarQube Community Edition](/blog/2021/02/12/SonarQube-change-branch-community-version).

@@ -27,4 +27,6 @@ Looking around online gives you a lot of options to get started with Git. You ca
 
 After getting to know how you can work with Git and push changes to a central location, do make sure your team knows about using branches and start using [feature branches](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) to work in isolation.
 
+I also wrote about [what to do when you committed to a protected master branch](/blog/2020/03/26/oops-commits-on-protected-master-branch).
+
 Want to know more? Reach out to me with any question you have.

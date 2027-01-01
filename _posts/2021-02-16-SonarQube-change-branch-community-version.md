@@ -7,7 +7,7 @@ description: "Find out how to change the default branch name in SonarQube Commun
 ---
 
 
-Small tidbit so I could potentially find this later on: If you are running SonarQube yourself with the Community Edition (for a POC for example, otherwise invest in yourself by getting a higher edition!) then you might find this useful.
+Small tidbit so I could potentially find this later on: If you are [running SonarQube yourself](/blog/2019/04/29/SonarQube-Azure-Default-Settings) with the Community Edition (for a POC for example, otherwise invest in yourself by getting a higher edition!) then you might find this useful.
 
 ## Default Branch name in Community Edition
 The default branch in SonarQube Community Edition is still locked to `master`. If you want to change that in SonarQube then there is no user interface option available, as is in higher editions under [Administration --> Branches and Pull Requests](https://docs.sonarqube.org/latest/branches/overview/).

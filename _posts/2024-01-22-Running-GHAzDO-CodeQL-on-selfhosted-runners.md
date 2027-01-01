@@ -6,7 +6,7 @@ tags: [GitHub Advanced Security for Azure DevOps, Azure DevOps, GHAzDo]
 description: "Configure CodeQL for GHAzDo on Azure DevOps self-hosted runners by correctly downloading, placing the bundle, and creating the required .complete marker file."
 ---
 
-When you start running CodeQL scans on your Azure DevOps environment on self-hosted runners, you'll learn that you have to do one extra step and that is install (and keep up to date!) the CodeQL bundle on your self-hosted runners. 
+When you start running [CodeQL scans on your Azure DevOps environment](/blog/2023/05/23/GitHub-Advanced-Security-Azure-DevOps) on self-hosted runners, you'll learn that you have to do one extra step and that is install (and keep up to date!) the CodeQL bundle on your self-hosted runners. 
 
 If you don't do this, you'll get an error like this:  
 ![Screenshot of a run on a self hosted runner](/images/2024/20240122/20240122_01_ErrorMessage.png)  

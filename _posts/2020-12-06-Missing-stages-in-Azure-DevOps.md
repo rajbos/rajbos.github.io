@@ -91,5 +91,7 @@ And the approval works as planned:
 
 So: wondering why an approval on an environment is blocking your whole pipeline? Or wondering why you only see one 'stage' indicator in the pipeline runs overview? Know you know how to fix it.
 
+I also wrote about [updating release variables across stages](/blog/2020/04/17/Azure-DevOps-update-release-variable-across-stages).
+
 # Request:
 Found this page with mostly the same searching around I was doing? Please let me know! Finding out these posts help someone else really makes my day. That also makes me feel less stupid 😁.

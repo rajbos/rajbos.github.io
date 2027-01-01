@@ -6,7 +6,7 @@ tags: [.NET Core]
 description: "Fix the 'Cannot find manifests file' error when installing a local .NET Core tool by running dotnet new tool-manifest, which requires .NET Core 3.0 or later."
 ---
 
-Last week I was testing some .NET tooling and wanted to install a tool locally instead of globally. To do so you run this command:
+Last week I was testing some .NET tooling and wanted to [install a tool locally instead of globally](/blog/2019/09/03/Running-dotnet-tools-in-azure-devops). To do so you run this command:
 
 ```powershell
 dotnet tool install dotnet-stryker

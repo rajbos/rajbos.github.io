@@ -78,3 +78,5 @@ Go to `Project settings`--> `Services` and enable the services you like to use.
 
 Reload the page and the enabled services are available. Here I enabled the `Boards` service:   
 ![Azure DevOps menu with the Boards hub back: Work Items, Boards, Backlogs, Sprints and Queries](/images/2018/20180910/2018-09_10-Work-Items-Boards.png) 
+
+I also wrote about [combining the best of GitHub and Azure DevOps](/blog/2021/04/23/GitHub-and-Azure-DevOps-best-of-both-worlds).

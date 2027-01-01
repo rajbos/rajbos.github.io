@@ -15,7 +15,7 @@ Last week I noticed our Azure Function wasn't running anymore and I got a pop-up
 When searching for this pattern, you can find a lot of examples that show you how the HttpClient does things and how to fix it (declare the client as static so it isn't disposed on every function execution). You can even find examples from [Troy Hunt](https://www.troyhunt.com/breaking-azure-functions-with-too-many-connections/) and from the [ALM Rangers](https://blogs.msdn.microsoft.com/visualstudioalmrangers/2018/04/03/how-we-checked-and-fixed-the-503-error-and-performance-issue-in-our-azure-function/).
 
 ## Monitoring
-Since we are using the [Azure Fluent SDK](https://github.com/Azure/azure-libraries-for-net) to retrieve information from an Azure Subscription, and that instantiates several HttpClients inside of it, I wanted to start monitoring the connection count first, to see if it was a gradual ramp up (first time finding it was 24 hours **after** deployment of a change), or something else.
+Since we are using the [Azure Fluent SDK](https://github.com/Azure/azure-libraries-for-net) to [retrieve information from an Azure Subscription](/blog/2018/08/23/Retrieve-AppSettings-for-an-App-Service-with-the-Fluent-SDK), and that instantiates several HttpClients inside of it, I wanted to start monitoring the connection count first, to see if it was a gradual ramp up (first time finding it was 24 hours **after** deployment of a change), or something else.
 
 Monitoring would give a better idea overall about the issue and it's part of the DevOps practice: you cannot improve things if you aren't monitoring them first.
 
@@ -37,3 +37,5 @@ Of course, the information is only available when you are running [Application I
 ## Fixing the used connection count
 After monitoring we changed the instantiation of the clients we used from the Azure Fluent SDK to static instances and you can see that the connection count has improved a lot:
 ![Improvement](/images/2018/20181024/2018_10_24_02_Metrics.png)
+
+I also wrote about [missing logs in Azure Functions](/blog/2019/01/13/Missing-Azure-Functions-Logs).

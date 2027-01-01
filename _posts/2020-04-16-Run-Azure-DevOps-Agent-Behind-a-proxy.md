@@ -67,4 +67,7 @@ The installation will then do the rest.
 .\config.cmd --proxyurl "https://fqdn.url.of.your.proxy:3128"
 ```
 If there are any errors, it will be logged in the `_diag` folder.
+
+I also wrote about [revoking the Personal Access Token of an agent after use](/blog/2018/08/03/VSTS-Personal-Access-Token-Agent-revoke-after-use).
+
 <!-- markdown-link-check-enable -->

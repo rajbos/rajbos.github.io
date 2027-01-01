@@ -44,3 +44,5 @@ Next, you'll find that NodeJS is used to send the requests to the SonarQube serv
 
 # End result
 And this is where we couldn't figure out how to include the certificate here. Given the time that it already cost to get here and the expectation that a hosted agent could still be needed (where you cannot trust your own certificates and need to have an official one), we stopped searching around for the solution and got an actual certificate. That prevented all these errors and also enables the usage of a hosted agent.
+
+I later wrote about [setting up SonarQube for Azure DevOps](/blog/2018/10/20/SonarQube-setup).

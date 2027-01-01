@@ -65,7 +65,7 @@ Even worse: installing multiple runners on the same machine in an effort to enab
 
 So as a best practice: if you really need a runner, create at least a new runner on a new machine for each repo and give it the minimum rights it needs to do its work.
 
-An even better option is to create a new runner for each run. For example use an [Action](https://github.com/machulav/ec2-github-runner) that creates a new runner just for that specific run, or host your runner on [AWS Fargate](https://dev.to/jimmydqv/github-self-hosted-runners-in-aws-part-1-fargate-39hi) or even setup auto-scaling [yourself](https://040code.github.io/2020/2020/05/25/scaling-selfhosted-action-runners).
+An even better option is to [create a new runner for each run](/blog/2021/08/06/GitHub-runners-on-kubernetes). For example use an [Action](https://github.com/machulav/ec2-github-runner) that creates a new runner just for that specific run, or host your runner on [AWS Fargate](https://dev.to/jimmydqv/github-self-hosted-runners-in-aws-part-1-fargate-39hi) or even setup auto-scaling [yourself](https://040code.github.io/2020/2020/05/25/scaling-selfhosted-action-runners).
 ##### Note: the options above all use AWS for hosting. I haven't seen any examples for this setup on Azure yet. If you have an Azure Example, let me know: I will add it to the list above.
 
 # Never use a private runner for your public repositories

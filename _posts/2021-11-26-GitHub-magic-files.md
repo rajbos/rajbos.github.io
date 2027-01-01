@@ -38,7 +38,7 @@ A list of all the magic files / links that I came across in GitHub. I also creat
 |auto-assign.yml|.github/workflows/ in the `demo-repository` that the organization onboarding [Tasks](https://github.com/devex-metrics) create for you|no|Workflow that runs the [Auto Assign](https://github.com/marketplace/actions/auto-assign-issues-prs) action (`pozil/auto-assign-issue`) to add assignees and reviewers to issues and pull requests when they are opened. See the [example file](https://github.com/devex-metrics/demo-repository/blob/main/.github/workflows/auto-assign.yml)|[Learn how automation works on GitHub](https://docs.github.com/actions)|
 |action.yml/action.yaml|root||Configuration file for an actions repository||
 |dependency-review-config.yml|.github|no|Dependency review configuration file|[Dependency review](https://github.com/actions/dependency-review-action#configuration-options)|
-|$GITHUB_STEP_SUMMARY|workflow||Job summary output in markdown|[Job summary](https://docs.github.com/en/actions/learn-github-actions/environment-variables#default-environment-variables)|
+|$GITHUB_STEP_SUMMARY|workflow||[Job summary output in markdown](/blog/2023/06/08/GITHUB_STEP_SUMMARY)|[Job summary](https://docs.github.com/en/actions/learn-github-actions/environment-variables#default-environment-variables)|
 
 ## GitHub Copilot Files
 With the rise of AI-powered development tools, GitHub Copilot has introduced its own set of magic files to help customize the AI experience for your specific repository context. These files help Copilot understand your project better and provide more relevant suggestions.

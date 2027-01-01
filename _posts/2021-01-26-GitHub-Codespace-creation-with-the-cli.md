@@ -46,4 +46,4 @@ Here you can see how those values match to a machine type:
 
 # Tips
 1. Keep in mind that the API for Codespaces is still in beta.
-1. Do note that for automating these API calls you cannot use a GitHub App: the scope for the Apps is not available (yet?). You can make this work with an OAuth App or a Personal Access Token (PAT).
+1. Do note that for automating these API calls you cannot use a GitHub App: the scope for the Apps is not available (yet?). You can make this work with an OAuth App or a [Personal Access Token (PAT)](/blog/2022/01/03/GitHub-Tokens).

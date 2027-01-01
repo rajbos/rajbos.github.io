@@ -40,3 +40,5 @@ Add these arguments:
 
 ## Step 4:
 Run the build and see some coverage results!
+
+I later wrote about [setting up SonarQube for Azure DevOps](/blog/2018/10/20/SonarQube-setup).

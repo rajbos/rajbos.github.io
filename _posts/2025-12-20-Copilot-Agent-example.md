@@ -53,7 +53,7 @@ Look at the last two workflow runs for <name of the workflow>. I notice that the
 
 ### 3. Add extra functionality to the repo:
 
-I have an example repo for hosting your own Private MCP Registry which is needed in especially an Enterprise setting. I got a question from someone how you would add a stdio type of MCP server to the configuration. So I started working on a prompt for that:
+I have an example repo for hosting your own [Private MCP Registry](/blog/2026/03/13/running-mcp-servers-securely) which is needed in especially an Enterprise setting. I got a question from someone how you would add a stdio type of MCP server to the configuration. So I started working on a prompt for that:
 
 ```
 We need an example how to register a stdio MCP server. Could you please add a working example for playwright mcp server(stdio MCP server).

@@ -66,7 +66,7 @@ After adding dependency scanning to your pipeline, a next step is to also update
 The only thing left to do is approving the Pull Request, which some teams even do automatically: how easy can you make it on yourself?
 
 Tools like [NuKeeper](https://nukeeper.com/) already have it available for the hosted versions of GitLab, Azure DevOps, GitHub and BitBucket for the .NET (Core) framework.
-I'm working on getting the update part as automated as well and sharing that setup [here](https://github.com/rajbos/dependency-updates), with for starters support for NPM and NuGet updates against a private GitLab environment.
+I'm working on getting the update part as automated as well and sharing that setup [here](https://github.com/rajbos/dependency-updates), with for starters support for NPM and [NuGet updates against a private GitLab environment](/blog/2020/11/03/use-nukeeper-manually-to-update-nuget-packages).
 
 ## Static Code Analysis
 After automating your build another step to take is including Static Code Analysis. Tools like [SonarQube](https://www.sonarqube.org/), [HPE Fortify](https://www.microfocus.com/en-us/products/static-code-analysis-sast/overview) or [GitHub's CodeQL](https://docs.github.com/en/free-pro-team@latest/github/finding-security-vulnerabilities-and-errors-in-your-code/about-code-scanning) are very well known and used products.

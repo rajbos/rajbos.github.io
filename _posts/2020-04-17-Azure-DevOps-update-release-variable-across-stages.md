@@ -111,3 +111,5 @@ There is an option to upload a file to the release pipeline, but then you cannot
 Write-Host "##vso[task.uploadfile]$($file.FullName)"
 ```
 ##### Note: you can then download this file with the logs for the release pipeline.
+
+I also wrote about [missing stages in Azure DevOps YAML pipelines](/blog/2020/12/06/Missing-stages-in-Azure-DevOps).

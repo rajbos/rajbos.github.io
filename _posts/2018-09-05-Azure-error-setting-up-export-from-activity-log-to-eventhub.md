@@ -6,7 +6,7 @@ tags: [Azure, Azure Monitor]
 description: "Find out how to fix the silent error when exporting Azure Activity Log to an Event Hub by registering the missing microsoft.insights resource provider."
 ---
 
-While working to setup an export from Activity Log to an Event Hub I got no response on a save action. This took some time to figure out why this happened, so I thought it could be helpful for someone else.
+While working to [setup an export from Activity Log to an Event Hub](/blog/2019/01/21/Setting-up-Azure-Monitor-to-trigger-your-Azure-Function) I got no response on a save action. This took some time to figure out why this happened, so I thought it could be helpful for someone else.
 
 ![Neon sign in the shape of a speech bubble that says hello](/images/2018/20180905/adam-solomon-472458-unsplash.jpg)
 #### Photo by [Adam Solomon on Unsplash](https://unsplash.com/photos/WHUDOzd5IYU)

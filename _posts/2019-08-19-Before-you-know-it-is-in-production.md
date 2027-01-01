@@ -19,7 +19,7 @@ I am just as guilty of this, hence this post for later referral :smile::
 ![The Cause of this](/images/2019/20190619/20190619_08_TheCauseOfThis.png)
 
 # Case in point
-Recently I was a member of the core team for running the infrastructure for [Global DevOps Bootcamp](https://www.globaldevopsbootcamp.com).
+Recently I was [a member of the core team](/blog/2019/06/18/GDBC-48-hours-in-the-life-of-a-team-member) for running the infrastructure for [Global DevOps Bootcamp](https://www.globaldevopsbootcamp.com).
 ![GDBC Logo](/images/2019/20190618/2019-06-18_01_GDBC_Logo.png)
 
 When we started, Jasper Gilhuis was trying to automate everything we needed to create the accounts and pages for the venues in Eventbrite (read more about his experience [here](https://jaspergilhuis.nl/2019/06/18/global-devops-bootcamp-write-up-registration-process/)) and he could not find an API for making the venue organizers a Co-admin in our Eventbrite event.
@@ -54,7 +54,7 @@ Since I did not want to run this application by hand but every night, I found ..
 
 # Provisioning Azure Resources
 
-After a couple of weeks we needed to start rolling out Azure Infrastructure (for more information, check out this [YouTube video](https://www.youtube.com/watch?v=VPKNvE9Lnpk&list=PLCnpc4jNC9lBPR65GtrXYMXyge4VKll9l&index=7&t=2s) where I explain what we did. All the resources we needed to create had a link back to the venue and teams that where in the database.... And so I added just another startup action to the tool to start running the steps to provision everything in Azure, based on the information in the database. Can you see where this is going???
+After a couple of weeks we needed to [start rolling out Azure Infrastructure](/blog/2019/06/23/GDBC-Azure-learnings) (for more information, check out this [YouTube video](https://www.youtube.com/watch?v=VPKNvE9Lnpk&list=PLCnpc4jNC9lBPR65GtrXYMXyge4VKll9l&index=7&t=2s) where I explain what we did. All the resources we needed to create had a link back to the venue and teams that where in the database.... And so I added just another startup action to the tool to start running the steps to provision everything in Azure, based on the information in the database. Can you see where this is going???
 
 # Startup actions for when you want to run the tool locally
 Initially this started out to be a tool so me or Jasper could run it locally, see all the Eventbrite screens fly by (later headless) and then do some other actions where added.

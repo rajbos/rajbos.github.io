@@ -36,6 +36,8 @@ Go to Activity Log, hit the `export` button:
 
  **PICK ALL REGIONS!!** Most activities we want to see are GLOBAL and those would be missed otherwise.
 
+I also wrote about [an error when setting up the export from the Activity Log to an Event Hub](/blog/2018/09/05/Azure-error-setting-up-export-from-activity-log-to-eventhub).
+
 ![Export activity log blade with Export to an event hub checked, next to the event hub namespace and policy selection](/images/2019/20190121/2019_01_21_Azure_Monitor_LinkEventHubToActivityLogExport.png)
 
 ## Configure the event hub to send the messages to the Azure Function
