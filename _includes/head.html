@@ -1,17 +1,35 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="{% if page.tags != [] %}{% for tag in page.tags %}{{ tag }},{% endfor %} {% else %}Azure DevOps, Azure, GitHub, GitHub Actions, Security, DevOps, C#, Development, CI, CD, CI/CD, Continuos Deployment, Continuos Integration, Continuous Improvement{% endif %}">
-    <meta name="robots" content="INDEX, FOLLOW">
+	{%- comment %} Tag pages with a single post are thin: keep them out of the index, but let crawlers follow the links. {% endcomment %}
+	{%- if page.type == 'tag' and page.posts.size < 2 %}
+	<meta name="robots" content="noindex, follow">
+	{%- else %}
+	<meta name="robots" content="index, follow">
+	{%- endif %}
 
 	<link rel="shortcut icon" type="image/png" href="/images/rob_pixel.png">
 
 	{% seo %}
+	{% feed_meta %}
+
+	{%- comment %}
+	  Social preview image. jekyll-seo-tag only emits og:image when the page sets `image:` in its front matter.
+	  For everything else: use the first image in the post, and fall back to the site logo.
+	{% endcomment %}
+	{%- unless page.image %}
+	{%- assign og_image = site.logo %}
+	{%- if page.layout == 'post' and page.content contains '<img src="' %}
+	{%- assign og_image_parts = page.content | split: '<img src="' %}
+	{%- assign og_image = og_image_parts[1] | split: '"' | first %}
+	{%- endif %}
+	<meta property="og:image" content="{{ og_image | absolute_url }}">
+	{%- endunless %}
 
 	<script defer data-domain="devopsjournal.io" src="https://plausible.io/js/plausible.js"></script>
-	
+
 	<!-- styles -->
 	<link href="/css/style.css" rel="stylesheet">
 	<link href="/css/syntax.css" rel="stylesheet">
-	
+
 </head>

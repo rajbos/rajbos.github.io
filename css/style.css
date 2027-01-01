@@ -706,3 +706,57 @@ tr:nth-child(odd) td { background: #FEFEFE; }
     font-weight: 600;
     color: #B35800;
 }
+/* ============================================================
+   Post lists (archive, tag and year pages, related posts)
+   ============================================================ */
+.post-list {
+    list-style: none;
+    padding-left: 0;
+}
+.post-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+.post-list .post-date {
+    display: inline-block;
+    min-width: 95px;
+    color: #666;
+    font-size: 14px;
+}
+.post-list-description {
+    margin: 4px 0 0;
+    color: #555;
+    font-size: 14px;
+}
+.archive-years a {
+    display: inline-block;
+    margin-right: 10px;
+}
+.tag-cloud {
+    margin: 15px 0 30px;
+}
+.related-posts {
+    padding: 0 15px 15px;
+}
+.related-posts h2 {
+    font-size: 22px;
+}
+
+/* ============================================================
+   Home page pagination
+   ============================================================ */
+.pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0 35px;
+}
+.pager-link {
+    font-weight: 700;
+}
+.pager-status {
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+}

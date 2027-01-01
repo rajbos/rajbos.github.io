@@ -1,0 +1,38 @@
+---
+layout: default
+title: Search
+permalink: /search/
+description: "Search all posts on DevOps Journal."
+sitemap: false
+---
+<h1>{{ page.title }}</h1>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<div id="search"></div>
+<noscript><p>Search needs JavaScript. You can also browse <a href="/blog/">all posts</a> or <a href="/blog/tags">all tags</a>.</p></noscript>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  // The index in /pagefind/ is generated after the Jekyll build (see .github/workflows/pages.yml),
+  // so it is not there with a plain local `jekyll serve`.
+  var searchElement = document.getElementById('search');
+  if (window.PagefindUI) {
+    // Pagefind links to the built file (….html); the canonical post URLs have no extension.
+    var clean = function (url) { return url.replace(/\.html(?=$|[?#])/, ''); };
+    var ui = new PagefindUI({
+      element: '#search',
+      showSubResults: true,
+      showImages: false,
+      autofocus: true,
+      processResult: function (result) {
+        result.url = clean(result.url);
+        (result.sub_results || []).forEach(function (sub) { sub.url = clean(sub.url); });
+        return result;
+      }
+    });
+    var query = new URLSearchParams(window.location.search).get('q');
+    if (query) { ui.triggerSearch(query); }
+  } else {
+    searchElement.innerHTML = '<p>The search index is not available in this build. Browse <a href="/blog/">all posts</a> or <a href="/blog/tags">all tags</a> instead.</p>';
+  }
+</script>

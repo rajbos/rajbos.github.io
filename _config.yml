@@ -12,34 +12,35 @@ social:
     - https://mstdn.social/@Rob_Bos
     - https://sessionize.com/RobBos
 markdown: kramdown
-site.baseurl: "devopsjournal.io"
 permalink: /blog/:year/:month/:day/:title
 theme: jekyll-theme-cayman
 plugins:
   - jemoji
-  - jekyll-paginate 
+  - jekyll-paginate
+  - jekyll-archives
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll/mastodon_webfinger
-tag_archive:
-  type: liquid
-  path: /tags/
+paginate: 15
+paginate_path: "/page:num/"
 jekyll-archives:
-  enabled: 
+  enabled:
     - year
-    - month
     - tags
-  layout:
-    year: year.html
-    tag:  tags.html
+  layouts:
+    year: year
+    tag: tag
   permalinks:
     year: '/:year/'
-    month: '/:year/:month/'
     tag: '/tag/:name/'
-tag_archive:
-  type: liquid
-  path: /tags/
 mastodon:
-  username: https://mstdn.social/@Rob_Bos
-  instance: rob@devopsjournal.io
+  username: Rob_Bos
+  instance: mstdn.social
+exclude:
+  - AGENTS.md
+  - Docs.md
+  - README.md
+  - LICENSE.md
+  - Make.ps1
+  - on-create.log
