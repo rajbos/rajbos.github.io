@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps Principles series"
 date: 2019-07-10
+tags: [DevOps, Video]
 description: "A DevOps Principles video series covering Shift Left, T-Shaped engineers, the four eyes principle, and automating everything to improve your team's delivery."
 ---
 

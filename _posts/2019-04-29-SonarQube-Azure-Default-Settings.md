@@ -2,12 +2,13 @@
 layout: post
 title: "SonarQube setup on Azure App Service"
 date: 2019-04-29
+tags: [SonarQube, Azure, Azure App Service]
 description: "Set up SonarQube on Azure App Service with ARM template, configure Azure SQL with contained users, enable Azure AD authentication, and block anonymous access."
 ---
 
 As noted in a [previous post](/blog/2018/10/20/SonarQube-setup), you can host a [SonarQube](https://www.sonarqube.org/) on an Azure App Service, thanks to <!-- markdown-link-check-disable --> [Nathan Vanderby](https://www.linkedin.com/in/nathan-vanderby-92a19814/), a Premier Field Engineer from Microsoft. <!-- markdown-link-check-enable -->He created an ARM template to run the SonarQube installation behind an Azure App Service with a Java host. This saves you a lot of steps mentioned above! You can find the scripts for it on [GitHub](https://github.com/vanderby/SonarQube-AzureAppService) or deploy it from the big `deploy on Azure` button.
 
-![](/images/2019/20190429/vikram-sundaramoorthy-1351879-unsplash.jpg)
+![Motocross rider in mid-air holding on to the bike with only his hands](/images/2019/20190429/vikram-sundaramoorthy-1351879-unsplash.jpg)
 <a style="background-color:black;color:white;text-decoration:none;padding:4px 6px;font-family:-apple-system, BlinkMacSystemFont, &quot;San Francisco&quot;, &quot;Helvetica Neue&quot;, Helvetica, Ubuntu, Roboto, Noto, &quot;Segoe UI&quot;, Arial, sans-serif;font-size:12px;font-weight:bold;line-height:1.2;display:inline-block;border-radius:3px" href="https://unsplash.com/@vikram46?utm_medium=referral&amp;utm_campaign=photographer-credit&amp;utm_content=creditBadge" target="_blank" rel="noopener noreferrer" title="Download free do whatever you want high-resolution photos from vikram sundaramoorthy"><span style="display:inline-block;padding:2px 3px"><svg xmlns="http://www.w3.org/2000/svg" style="height:12px;width:auto;position:relative;vertical-align:middle;top:-2px;fill:white" viewBox="0 0 32 32"><title>unsplash-logo</title><path d="M10 9V0h12v9H10zm12 5h10v18H0V14h10v9h12v-9z"></path></svg></span><span style="display:inline-block;padding:2px 3px">Photo by Vikram Sundaramoorthy</span></a>
 
 Several benefits you get from hosting SonarQube on an App Service:
@@ -101,4 +102,4 @@ Go to `Administration`, `Configuration`, `General` --> `Server base URL` to set 
 If you don't want to show the state of your projects to the entire world, don't forget to change the default setting for this. Since the free edition is available for open source projects, this setting is `on` by default.
 You can find it under Administration:
 
-![](/images/2019/20190429/2019-05-04SecureSonarQubeServer.png)
+![SonarQube Administration, General Settings, Security with Force user authentication switched on](/images/2019/20190429/2019-05-04SecureSonarQubeServer.png)

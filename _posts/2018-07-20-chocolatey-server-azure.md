@@ -2,6 +2,7 @@
 layout: post
 title: "Chocolatey Server in Azure"
 date: 2018-07-20
+tags: [Azure, Chocolatey, Windows]
 description: "Learn how to set up a Chocolatey package server in Azure using an ARM template, create NuGet-wrapped packages, and install them on a Windows client machine."
 ---
 

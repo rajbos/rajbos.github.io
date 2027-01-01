@@ -2,6 +2,7 @@
 layout: post
 title: "Fixing error in .NET Core tool installation"
 date: 2019-09-03
+tags: [.NET Core]
 description: "Fix the 'Cannot find manifests file' error when installing a local .NET Core tool by running dotnet new tool-manifest, which requires .NET Core 3.0 or later."
 ---
 

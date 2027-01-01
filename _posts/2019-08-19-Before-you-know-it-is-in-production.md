@@ -2,6 +2,7 @@
 layout: post
 title: "Before you know, it is in production"
 date: 2019-06-19
+tags: [GDBC, Azure, Selenium]
 description: "Explore how a simple Selenium proof-of-concept for GDBC Eventbrite automation grew step by step into a full Azure provisioning pipeline used in production."
 ---
 

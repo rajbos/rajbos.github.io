@@ -8,6 +8,7 @@ This is a Jekyll-based static site hosted on GitHub Pages, using the `jekyll-the
   - **New Post**: Run `.\Make.ps1 -Command new-post` to generate a new post with correct front matter.
   - **New Images**: Run `.\Make.ps1 -Command new-images` to create the daily image folder structure (`images/YYYY/YYYYMMDD`).
 - **Build**: Standard Jekyll build process (`bundle exec jekyll build/serve`).
+- **Test**: `npm test` in `_tests/` checks a built site in `_site` (see "Tests" in `README.md`). When it reports a broken link or missing metadata, fix the content, not the test.
 
 ## Content Conventions
 - **Posts**: Located in `_posts/`.
@@ -19,6 +20,7 @@ This is a Jekyll-based static site hosted on GitHub Pages, using the `jekyll-the
     title: "Title Here"
     date: YYYY-MM-DD
     tags: [Tag1, Tag2]
+    description: "Required, 150-160 characters"
     ---
     ```
 - **Images**:
@@ -47,6 +49,8 @@ Image paths start from the image folder, so when an image path is copied in, it 
 
 ## Markdown Writing Guidelines
 
+When writing, editing, or reviewing a blog post, use the `blog-writing` skill (`.github/skills/blog-writing/SKILL.md`). It carries the full trope catalogue and the self-review workflow. The summary below is the quick reference.
+
 The following apply when writing or editing `.md` files, particularly blog posts in `_posts/`.
 
 ### Writing Style
@@ -65,7 +69,7 @@ The following apply when writing or editing `.md` files, particularly blog posts
 
 ### AI Writing Tropes to Avoid
 
-Source: [tropes.fyi/directory](https://tropes.fyi/directory) — refresh with `check-ai-tropes.prompt.md`.
+Sources: [tropes.fyi/directory](https://tropes.fyi/directory) and [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) — refresh with `check-ai-tropes.prompt.md`. Full catalogue with examples: `.github/skills/blog-writing/references/ai-tropes.md`.
 
 **Sentence structure**
 - Negative parallelism: "It's not X — it's Y" / "not because X, but because Y"

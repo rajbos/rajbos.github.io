@@ -2,6 +2,7 @@
 layout: post
 title: "Azure Repos: Authenticate Git with a PAT"
 date: 2020-11-08
+tags: [Azure DevOps, Azure Repos, Git, Personal Access Tokens]
 description: "Learn how to authenticate Git against Azure DevOps using a Personal Access Token by adding an extra authorization header at repo, project, or org level."
 ---
 

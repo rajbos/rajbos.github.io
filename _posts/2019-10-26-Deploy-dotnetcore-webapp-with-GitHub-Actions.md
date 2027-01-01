@@ -87,6 +87,7 @@ By now my mail application has caught up as well: on each failed run, GitHub sen
 
 # Complete workflow
 By now I have the current workflow that is running as I want it to:
+{% raw %}
 ``` yaml
 name: .NET Core
 
@@ -117,6 +118,7 @@ jobs:
         publish-profile: ${{ secrets.publish_profile }} # Define secret variable in repository settings as per action documentation
         package: './dotnetcorewebapp'
 ```
+{% endraw %}
 
 And with that setup I have my first successful run!
 

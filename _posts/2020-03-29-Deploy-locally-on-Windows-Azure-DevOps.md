@@ -2,6 +2,7 @@
 layout: post
 title: "Deploy local IIS application on Windows with Azure DevOps"
 date: 2020-03-29
+tags: [Azure DevOps, IIS, Windows, Continuous Deployment]
 description: "Set up an Azure DevOps agent on a local Windows machine to deploy an IIS web application without PowerShell remoting, including WinRM configuration steps."
 ---
 

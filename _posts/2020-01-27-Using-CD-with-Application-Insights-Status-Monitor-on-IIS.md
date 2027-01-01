@@ -2,6 +2,7 @@
 layout: post
 title: "Using CD with Application Insights Status Monitor on IIS"
 date: 2020-01-27
+tags: [Application Insights, IIS, Continuous Deployment]
 description: "Fix Application Insights Status Monitor losing its IIS connection during CD deployments by including the required Status Monitor binaries in your package."
 ---
 
@@ -23,7 +24,7 @@ Figuring out what was happening took some time and meticulously checking before 
 After taking care of the default settings in the `ApplicationInsights.config` (instrumentation key) and `web.config` (handlers),
 we found out that we needed to include the binaries in the bin folder that the Status Monitor sneakily added to our application directory:
 
-![](/images/2020/20200127/20200122_binaries.png)
+![Contents of the bin folder in the repository with the Application Insights DLLs](/images/2020/20200127/20200122_binaries.png)
 
 After adding these files (for example in an internal NuGet package) and including them during our deployment, the Status Monitor now stays
 connected and sending telemetry to you Application Insights instance.

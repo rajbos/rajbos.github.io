@@ -2,7 +2,7 @@
 layout: post
 title: "GitHub Actions & Security: Best practices"
 date: 2021-02-06
-tags: [GitHub, GitHub Actions, Security, Securely, Best practices]
+tags: [GitHub, GitHub Actions, Security, Securely, Best Practices]
 description: "An overview of GitHub Actions security best practices, covering forked repos, private runners, preventing pwn requests, and setting up an internal marketplace."
 ---
 

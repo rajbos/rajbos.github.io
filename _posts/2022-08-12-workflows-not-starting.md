@@ -32,7 +32,7 @@ I have ran into this myself and looked for 15 minutes before I saw what was wron
 It needs to be stored in the following folder: `/.github/workflows/`. And that folder is `workflows` (plural) and **not** `workflow` (singular). 
 
 ## Next, pushing with a user?
-If you make changes within a workflow and did not set any user information (a Personal Access Token or with a GitHub App, more info [in this post](blog/2022/01/03/GitHub-Tokens)), then you are using the GitHub Actions Bot (a GitHub App under the covers), that creates a default GITHUB_TOKEN that can have write access to your repository. GitHub has built in that this token **never triggers a workflow run**, to prevent an endless loop of actions triggering workflows, that write files, create issues, or something else, and then trigger another actions run.
+If you make changes within a workflow and did not set any user information (a Personal Access Token or with a GitHub App, more info [in this post](/blog/2022/01/03/GitHub-Tokens)), then you are using the GitHub Actions Bot (a GitHub App under the covers), that creates a default GITHUB_TOKEN that can have write access to your repository. GitHub has built in that this token **never triggers a workflow run**, to prevent an endless loop of actions triggering workflows, that write files, create issues, or something else, and then trigger another actions run.
 
 ## Scheduled runs not starting
 When you add your first schedule for a daily run, you might be surprised that it does not start at the schedule you have set. You might scratch you head and wait for a couple of days, and nothing will happen.
@@ -52,6 +52,13 @@ There are other reasons why a schedule might not trigger:
 1. The workflow might have been disabled. On forks all workflows get disabled and you need to manually enabled them (makes sense of course). Additionally: in a public repository, scheduled workflows are automatically disabled when no repository activity has occurred in 60 days. The account that last changed the workflow will get an email notification after around 23 days of inactivity in a repository:
 
 ![Screenshot of the mail message being send that the workflow will be disabled soon](/images/2022/20220812/20220812_EmailNotification.png)
+
+### Schedules do not start after the initial push of a (mirrored) repository
+Another one I ran into: I mirrored a repository to a new location, so the full history, including the workflow files with a `schedule` trigger, was pushed in one go. I did not make any changes on `main` afterwards, I only added the Actions variables and secrets the workflow needed. The workflow was on the default branch, enabled, and the cron expression was valid, but the schedule never started.
+
+What worked for me was to switch the default branch of the repository to another branch and then switch it back to `main` again (Settings > Branches > Default branch). Without making any changes to the repository, the schedule started running at the next scheduled time.
+
+I have not found official documentation on why this happens. My assumption is that the schedule is only registered for the workflow once GitHub processes a change to the default branch, and that this does not happen for the initial (mirror) push. So if you are in this situation, and a new commit on the default branch is not an option or not wanted, switching the default branch and back is a harmless way to get it going. Making a (small) commit on the default branch should work as well.
 
 ## Manual runs (workflow_dispatch) UI is not visible
 This is the common next step when the schedule does not start: you just add a workflow dispatch trigger to the workflow to trigger it manually. But since this is a new workflow that has not existed yet, the UI for it to trigger is not visible! This is the same as creating a new workflow file with this trigger in one go. 
