@@ -54,6 +54,8 @@ jobs:
       # Also uploaded for pull requests, so the built site can be downloaded and reviewed
       - uses: actions/upload-pages-artifact@v5
         with:
+          # keep .well-known/webfinger (Mastodon discovery)
+          include-hidden-files: true
           path: _site
 
   deploy:

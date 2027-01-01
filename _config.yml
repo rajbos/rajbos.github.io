@@ -37,6 +37,12 @@ jekyll-archives:
 mastodon:
   username: Rob_Bos
   instance: mstdn.social
+defaults:
+  # old static test page: stays reachable, but not in the sitemap
+  - scope:
+      path: "testing"
+    values:
+      sitemap: false
 exclude:
   - AGENTS.md
   - Docs.md
