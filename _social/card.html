@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  /* Colors of the site's navbar. The font and the photo are added by generate.js. */
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1200px;
+    height: 630px;
+    display: flex;
+    flex-direction: column;
+    padding: 64px 72px 56px;
+    border-left: 20px solid darkorange;
+    background: darkslategray;
+    color: white;
+    font-family: "Inter Variable";
+  }
+  #site { color: darkorange; font-size: 32px; font-weight: 700; }
+  #middle { flex: 1; min-height: 0; display: flex; align-items: center; gap: 56px; }
+  #title {
+    flex: 1;
+    min-width: 0;
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  #photo { width: 250px; height: 250px; border-radius: 50%; border: 6px solid darkorange; object-fit: cover; object-position: 50% 25%; }
+  #footer { display: flex; justify-content: space-between; font-size: 28px; font-weight: 500; color: #d5e0e0; }
+</style>
+</head>
+<body>
+  <div id="site"></div>
+  <div id="middle"><div id="title"></div><img id="photo" alt=""></div>
+  <div id="footer"><span id="author">Rob Bos</span><span id="detail"></span></div>
+</body>
+</html>

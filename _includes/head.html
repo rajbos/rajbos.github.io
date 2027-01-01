@@ -16,19 +16,6 @@
 	{% seo %}
 	{% feed_meta %}
 
-	{%- comment %}
-	  Social preview image. jekyll-seo-tag only emits og:image when the page sets `image:` in its front matter.
-	  For everything else: use the first image in the post, and fall back to the site logo.
-	{% endcomment %}
-	{%- unless page.image %}
-	{%- assign og_image = site.logo %}
-	{%- if page.layout == 'post' and page.content contains '<img src="' %}
-	{%- assign og_image_parts = page.content | split: '<img src="' %}
-	{%- assign og_image = og_image_parts[1] | split: '"' | first %}
-	{%- endif %}
-	<meta property="og:image" content="{{ og_image | absolute_url }}">
-	{%- endunless %}
-
 	<script defer data-domain="devopsjournal.io" src="https://plausible.io/js/plausible.js"></script>
 
 	<!-- styles -->

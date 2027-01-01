@@ -6,3 +6,6 @@ _config_dev.yml
 # site tests
 _tests/node_modules/
 _tests/test-results/
+
+# social preview images
+_social/node_modules/
