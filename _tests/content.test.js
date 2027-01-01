@@ -19,7 +19,7 @@ const pages = new Map(
 const POST_FILE = /^blog\/\d{4}\/\d{2}\/\d{2}\/([^/]+?)(?:\/index)?\.html$/;
 const posts = [...pages]
   .filter(([file]) => POST_FILE.test(file))
-  // skip the redirect pages from _plugins/trailing_slash_redirects.rb
+  // skip the redirect pages from _plugins/post_redirects.rb
   .filter(([, page]) => !page.querySelector('meta[http-equiv="refresh"]'))
   .map(([file, page]) => ({ file, page, slug: file.match(POST_FILE)[1] }));
 
@@ -50,6 +50,21 @@ test('every post in _posts is built', () => {
   const expected = sources.filter(({ name, data }) =>
     data.published !== false && new Date(data.date ?? name.slice(0, 10)) <= new Date());
   assertNone(expected.filter(({ post }) => !post).map(({ name }) => name), 'Posts missing from the build');
+});
+
+test('a post also answers on the date in its file name', () => {
+  // The URL uses the date in the front matter. Another date in the file name needs a redirect.
+  const problems = [];
+  for (const { name, post } of sources) {
+    if (!post) continue; // reported by 'every post in _posts is built'
+    const date = name.slice(0, 10).replaceAll('-', '/');
+    if (post.file.includes(`/${date}/`)) continue;
+    const url = new URL(`/blog/${date}/${post.slug}`, ORIGIN);
+    const file = resolvePath(url.pathname);
+    const canonical = file && pages.get(file)?.querySelector('link[rel="canonical"]')?.getAttribute('href');
+    if (canonical !== urlOf(post.file).href) problems.push(`${url.pathname} -> ${canonical ?? '404'}`);
+  }
+  assertNone(problems, 'File name dates without a redirect to the post');
 });
 
 test('internal links and images resolve to a file in the build', () => {
