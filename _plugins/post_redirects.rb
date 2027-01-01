@@ -9,10 +9,13 @@ require "json"
 #
 # GitHub Pages serves Title.html for /Title even when a Title/ folder exists, so the canonical URL
 # keeps answering 200 without a redirect.
-module TrailingSlashRedirects
+#
+# The same redirect is written for posts whose file name has another date than their front matter.
+# The URL uses the front matter date, so links with the date from the file name were a 404 too.
+module PostRedirects
   class RedirectPage < Jekyll::PageWithoutAFile
-    def initialize(site, post)
-      super(site, site.source, Jekyll::URL.unescape_path(post.url), "index.html")
+    def initialize(site, post, from)
+      super(site, site.source, Jekyll::URL.unescape_path(from), "index.html")
       data["layout"] = nil
       data["sitemap"] = false
       data["render_with_liquid"] = false
@@ -51,11 +54,27 @@ module TrailingSlashRedirects
     priority :low
 
     def generate(site)
+      taken = site.posts.docs.map(&:url)
+
       site.posts.docs.each do |post|
         next if post.url.end_with?("/", ".html")
 
-        site.pages << RedirectPage.new(site, post)
+        site.pages << RedirectPage.new(site, post, post.url)
+
+        old_url = file_name_url(post)
+        next if old_url.nil? || taken.include?(old_url)
+
+        taken << old_url
+        site.pages << RedirectPage.new(site, post, old_url)
       end
+    end
+
+    private
+
+    # The post's URL with the date from its file name, or nil without such a date
+    def file_name_url(post)
+      date = File.basename(post.path)[/\A\d{4}-\d{2}-\d{2}(?=-)/]
+      date && post.url.sub(%r{/\d{4}/\d{2}/\d{2}/}, "/#{date.tr("-", "/")}/")
     end
   end
 end
