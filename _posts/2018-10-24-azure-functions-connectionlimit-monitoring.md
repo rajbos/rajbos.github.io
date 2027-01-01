@@ -2,6 +2,7 @@
 layout: post
 title: "Azure Functions Connection Monitoring"
 date: 2018-10-24
+tags: [Azure, Azure Functions, Application Insights, Monitoring]
 description: "Learn how to monitor and fix Azure Functions connection limit errors caused by HttpClient, using Application Insights metrics and static client instantiation."
 ---
 

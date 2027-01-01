@@ -2,6 +2,7 @@
 layout: post
 title: "Lets Encrypt: Manually get a certificate on Windows for an Azure App Service"
 date: 2019-08-27
+tags: [Azure, Azure App Service, certificates, Windows]
 description: "Step-by-step guide to manually renewing a Let's Encrypt certificate for Azure App Service on Windows using WSL Certbot and OpenSSL to convert PEM to PFX."
 ---
 

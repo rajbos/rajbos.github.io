@@ -2,6 +2,7 @@
 layout: post
 title: "GDBC: Link overview"
 date: 2019-07-07
+tags: [GDBC, Community]
 description: "A curated link overview of all Global DevOps Bootcamp 2019 blog posts, covering Azure learnings, monitoring, registration, and attendee experiences worldwide."
 ---
 

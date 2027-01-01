@@ -2,6 +2,7 @@
 layout: post
 title: "Fixing .NET Core tool update issues"
 date: 2020-09-18
+tags: [.NET Core]
 description: "Resolve the .NET Core global tool update error for dotnet-ef by removing the old tool store folder and executable before running the update command again."
 ---
 

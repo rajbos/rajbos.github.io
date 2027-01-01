@@ -2,6 +2,7 @@
 layout: post
 title: "Using excerpts in Jekyll"
 date: 2017-12-29
+tags: [Jekyll, GitHub Pages, Blog]
 description: "Learn how to display custom post excerpts on your Jekyll index page using special HTML comment tags to mark the start and end of your post summary text."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "Run .NET Core programs in Azure DevOps"
 date: 2019-08-17
+tags: [Azure DevOps, Azure Pipelines, .NET Core]
 description: "Two ways to run a .NET Core console application in Azure DevOps: publishing a self-contained Windows executable or calling the assembly via a PowerShell task."
 ---
 

@@ -2,6 +2,7 @@
 layout: post
 title: "Azure Repos Policy Settings Issue"
 date: 2020-01-21
+tags: [Azure DevOps, Azure Repos]
 description: "Understand why Azure Repos policy settings became uneditable and how a Deny permission on the Contributors group blocks Project Administrators from editing."
 ---
 

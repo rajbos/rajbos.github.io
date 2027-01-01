@@ -2,6 +2,7 @@
 layout: post
 title: "Missing Azure Functions Logs"
 date: 2019-01-13
+tags: [Azure, Azure Functions, Application Insights]
 description: "Find out why Azure Functions run logs appear missing when Application Insights sampling is turned on, and how to disable sampling to restore all log entries."
 ---
 

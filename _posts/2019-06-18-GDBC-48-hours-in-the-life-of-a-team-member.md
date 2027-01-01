@@ -2,6 +2,7 @@
 layout: post
 title: "GDBC: 48 hours in the life of a team member"
 date: 2019-06-18
+tags: [GDBC, Azure, Community]
 description: "A first-person account of the 48 hours organising Global DevOps Bootcamp 2019, from provisioning Azure infrastructure to monitoring the live event worldwide."
 ---
 

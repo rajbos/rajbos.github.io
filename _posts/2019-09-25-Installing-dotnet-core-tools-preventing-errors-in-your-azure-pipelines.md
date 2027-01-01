@@ -2,6 +2,7 @@
 layout: post
 title: "Installing .NET Core tools: Preventing errors in your Azure Pipelines"
 date: 2019-09-25
+tags: [Azure DevOps, Azure Pipelines, .NET Core]
 description: "Discover the workaround for .NET Core global tool install errors in Azure Pipelines when a tool is already installed, using dotnet tool update instead."
 ---
 

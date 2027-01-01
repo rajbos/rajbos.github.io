@@ -2,6 +2,7 @@
 layout: post
 title: "Webservice Plan Scaling in Azure Machine Learning Studio"
 date: 2019-02-25
+tags: [Azure, Azure Machine Learning]
 description: "Learn how to find and scale your Azure Machine Learning Studio web service plan using the services.azureml.net portal, including downgrading to the free tier."
 ---
 

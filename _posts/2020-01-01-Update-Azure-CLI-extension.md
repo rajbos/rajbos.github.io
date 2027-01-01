@@ -2,6 +2,7 @@
 layout: post
 title: "Update Azure CLI Extensions"
 date: 2020-01-09
+tags: [Azure, Azure CLI, Azure DevOps]
 description: "Learn how to check, list, and update Azure CLI extensions like azure-devops, including why the update command gives no feedback unless you add --verbose."
 ---
 

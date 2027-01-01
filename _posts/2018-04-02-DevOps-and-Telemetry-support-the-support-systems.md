@@ -2,6 +2,7 @@
 layout: post
 title: "DevOps and Telemetry: Support on the supporting systems"
 date: 2018-04-02
+tags: [DevOps, Monitoring, Security, certificates]
 description: "Part 3 of the DevOps telemetry series covers monitoring SSL certificate validity and security headers using SSLLabs and SecurityHeaders.com in your pipeline."
 ---
 

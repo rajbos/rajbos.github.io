@@ -2,6 +2,7 @@
 layout: post
 title: "Use Stryker for .NET code in Azure DevOps"
 date: 2019-09-04
+tags: [Stryker, Mutation Testing, Azure DevOps, .NET Core]
 description: "Learn how to integrate Stryker mutation testing for .NET Core into an Azure DevOps build pipeline, configure mutation thresholds, and analyse the HTML report."
 ---
 

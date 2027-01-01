@@ -2,6 +2,7 @@
 layout: post
 title: "Using EntityFramework Core tooling with .NET Standard"
 date: 2020-04-23
+tags: [.NET Core, Entity Framework]
 description: "Learn how to run EntityFramework Core migrations on a .NET Standard library by using a companion .NET Core startup project with the correct CLI commands."
 ---
 

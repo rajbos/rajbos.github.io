@@ -2,6 +2,7 @@
 layout: post
 title: "Setting up Azure Monitor to trigger your Azure Function"
 date: 2019-01-21
+tags: [Azure, Azure Monitor, Azure Functions]
 description: "Learn how to connect Azure Monitor Activity Log to an Event Hub and trigger an Azure Function, with step-by-step guidance using the Azure Portal and Azure CLI."
 ---
 

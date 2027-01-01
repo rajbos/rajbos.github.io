@@ -2,6 +2,7 @@
 layout: post
 title: "ASP.NET Demoproject started"
 date: 2015-05-19
+tags: [ASP.NET, Visual Studio]
 description: "Starting a new ASP.NET MVC 6 demo project in Visual Studio 2015 to explore new features, with the source code published on GitHub for future reference."
 ---
 
