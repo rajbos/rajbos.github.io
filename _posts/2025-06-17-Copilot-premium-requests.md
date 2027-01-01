@@ -8,6 +8,8 @@ description: "Get a complete overview of GitHub Copilot Premium Requests, includ
 
 Some important changes are happening, which means you will need to start paying for the amount of Generative AI you use with GitHub Copilot. This will finally make the end-user think about the monetary cost of executing a request with a Large Language Model, so they realize this stuff is not running for free. In that sense we have been spoiled, so it is time to take up some ownership here for the end-users. This post will give you an overview of what you need to expect and how you can protect yourself from overspending.
 
+I later wrote about [the move to usage-based billing and the business value of AI](/blog/2026/05/15/ai-billing-business-value).
+
 # What is Premium Requests for GitHub Copilot ?
 Tomorrow the 18th is the date GitHub Copilot [Premium Requests](https://docs.github.com/en/copilot/managing-copilot/monitoring-usage-and-entitlements/about-premium-requests) will be enforced (see the docs [here](https://docs.github.com/en/copilot/managing-copilot/monitoring-usage-and-entitlements/about-premium-requests)).
 
@@ -24,8 +26,8 @@ Here is an overview of the main features that will consume a premium request:
 - Every step in the Coding Agent: 1 premium request. The agent can decide to make multiple steps, and will thus consume a premium request for each step. Note: I hope that the agent will also come with a "max requests" setting, so that you can limit the amount of requests it can make in a single conversation and prevent it from overspending.
 - Requesting a Code Review in a Pull Request: 1 premium request
 - Agent Mode in an editor: 1 premium request per user initiated request
-- Copilot Coding Agent: use 1 premium requests per time you trigger it. Starting the task is a trigger. Adding a comment afterwards (and thus starting a follow up task) is a trigger and thus an extra premium request.
-- From the docs [here](https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/understanding-and-managing-requests-in-copilot), Copilot Spaces and Extensions also consume premium requests, but it is not clear how many requests they consume or for what. I can imagine that a Chat Turn against a Copilot Space will consume a premium request each time, and same for Copilot Extensions. For the latter it is also not clear if that is for both local extensions (like the @Azure extension that runs locally inside of VS Code), or also for the remote extensions that are installed as GitHub Apps in your organization.
+- [Copilot Coding Agent](/blog/2025/12/20/Copilot-Agent-example): use 1 premium requests per time you trigger it. Starting the task is a trigger. Adding a comment afterwards (and thus starting a follow up task) is a trigger and thus an extra premium request.
+- From the docs [here](https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/understanding-and-managing-requests-in-copilot), Copilot Spaces and Extensions also consume premium requests, but it is not clear how many requests they consume or for what. I can imagine that a Chat Turn against a Copilot Space will consume a premium request each time, and same for [Copilot Extensions](/blog/2024/09/14/GitHub-Copilot-Extensions). For the latter it is also not clear if that is for both local extensions (like the @Azure extension that runs locally inside of VS Code), or also for the remote extensions that are installed as GitHub Apps in your organization.
 
 ## Free plan
 If you are on a Free plan, even the base model will consume a premium request if you are using the Chat feature. 

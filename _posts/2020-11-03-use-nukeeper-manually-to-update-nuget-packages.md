@@ -35,7 +35,7 @@ To still get everything working, I needed to set things up manually with this fl
 6. Create a Pull Request
 ```
 
-Since we already have a continuous integration pipeline setup, the pull request automatically starts a pipeline that will build and test the solution, so that will make sure the incoming changes don't break anything.
+Since we already have a [continuous integration pipeline](/blog/2020/12/31/DevOps-Continuous-Integration) setup, the pull request automatically starts a pipeline that will build and test the solution, so that will make sure the incoming changes don't break anything.
 
 # Checking with NuKeeper manually
 I wanted to run NuKeeper and then find out if there are updates available. Currently this is not possible to do in one call: there are some output parameters available, but nothing that is easily usable out of the box.

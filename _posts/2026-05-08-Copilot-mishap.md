@@ -25,6 +25,6 @@ So just an example of how easy it is to shoot yourself in the foot with AI. I ta
 
 ## Side note: Copilot CLI extensions!
 
-This whole thing now lead me to look at Copilot CLI extensions, which I had heard about before. There is some explanaion on the GitHub docs on [installing plugins](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing), but not really how that extension ecosystem is loaded. I found a great blogpost that goes into the details of how to create your own extensions, and how they are loaded by the Copilot CLI, which is really interesting. You can find it here: [GitHub Copilot CLI Extensions: The Most Powerful Feature Nobody's Talking About](https://htek.dev/articles/github-copilot-cli-extensions-complete-guide/).
+This whole thing now lead me to look at [Copilot CLI extensions](/blog/2026/05/01/Copilot-extension-governance-concerns), which I had heard about before. There is some explanaion on the GitHub docs on [installing plugins](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing), but not really how that extension ecosystem is loaded. I found a great blogpost that goes into the details of how to create your own extensions, and how they are loaded by the Copilot CLI, which is really interesting. You can find it here: [GitHub Copilot CLI Extensions: The Most Powerful Feature Nobody's Talking About](https://htek.dev/articles/github-copilot-cli-extensions-complete-guide/).
 
 Have fun discovering that!

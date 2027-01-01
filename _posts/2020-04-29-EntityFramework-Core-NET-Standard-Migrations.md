@@ -58,3 +58,5 @@ So, with `--project Provisioning.DataLibrary` it knows where it needs to create 
 And with `--project Provisioning.ConsoleApp` it can find a .NET Core project to target.
 
 In the end it's not that complicated, but certainly not intuitive.
+
+I also wrote about [fixing .NET Core tool update issues](/blog/2020/09/18/fixing-dotnet-core-update-issues).

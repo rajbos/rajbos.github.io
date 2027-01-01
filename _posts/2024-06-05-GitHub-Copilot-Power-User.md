@@ -16,3 +16,5 @@ I'm showing my prompts and the results, as well where Copilot failed to help me 
 
 # Slides
 The slides for this video should be self explanatory if you prefer to read instead of watch. You can find them here: [GitHub Copilot - Power user example](/slides/20240605_GitHub_Copilot_Power_User.pdf).
+
+I also made a [power user example for GitHub Copilot Chat](/blog/2024/06/19/GitHub-Copilot-Chat-Power-User).

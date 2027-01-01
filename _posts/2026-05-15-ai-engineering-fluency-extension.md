@@ -29,7 +29,7 @@ Clicking the status bar icon opens a detailed panel showing:
 
 ![Screenshot of the extension detail panel](/images/2026/20260515/20260515_usage-by-editor.png)
 
-On the day I recorded the walkthrough, I had already hit 23 distinct working sessions and gone through over 120 million tokens across different tools. You can view charts per day, per week, or per month. I noticed my own usage has been following a hockey stick pattern since November — it just keeps going up. The charts also let you slice by model, editor, or even repository.
+On the day I recorded the walkthrough, I had already hit 23 distinct working sessions and gone through over 120 million tokens across different tools. You can view charts per day, per week, or per month. I noticed my own usage has been following a [hockey stick pattern](/blog/2026/05/15/ai-billing-business-value) since November — it just keeps going up. The charts also let you slice by model, editor, or even repository.
 
 The dashboard also breaks activity down by mode. In my case, a lot of sessions happen in CLI tools and agent mode, but I still use ask mode for direct questions. That distinction matters because not every AI interaction is the same kind of work.
 

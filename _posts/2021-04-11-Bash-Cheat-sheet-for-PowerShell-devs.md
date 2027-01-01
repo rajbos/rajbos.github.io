@@ -74,7 +74,7 @@ The thing that always gets me, is that dang string interpolation difference:
 In bash there is no cls command shortcut. Always use `clear` to have the same result.
 
 # LastExitCode and returning it from a script
-Just like in PowerShell you can use `$?` to check the last exit codes. In the example below I'm deploying a CDK stack to AWS (Infrastructure as code).
+Just like in PowerShell you can use `$?` to [check the last exit codes](/blog/2019/07/12/Azure-CLI-PowerShell). In the example below I'm deploying a CDK stack to AWS (Infrastructure as code).
 And saving the exit code of the npm command so I can check it, log it and return it to the caller of this shell script.
 
 ```

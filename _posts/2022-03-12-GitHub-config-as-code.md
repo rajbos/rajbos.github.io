@@ -48,7 +48,7 @@ Reading that from parsing the yaml gives me two loops to create: for each team a
 ## Step 2: define the way you want to build your workflow
 For most languages there will be an library available to parse the yaml, so it becomes a choice on what you would like to use for the automation. It depends on what your team already knows and how easy you want to be able to test this. These days I skip having a hard to manage setup and go to something really simple: [github-script](https://github.com/actions/github-script). This is a JavaScript Action that you can give your own script file and it will execute that for you. Inside your script you then get access to the GitHub contexts with authenticated clients and calls for all the API's you need. You can even run it with an [access token](/blog/2022/01/03/GitHub-Tokens) from a GitHub App (since we only use the organization level API's here, this will work).
 
-[github-script](https://github.com/actions/github-script) also helps with having your code in JavaScript already: if you later want to make this a building block and make an action out of it, you are ready to go!
+[github-script](https://github.com/actions/github-script) also helps with having your code in JavaScript already: if you later want to make this a building block and [make an action out of it](/blog/2022/06/01/creating-a-github-action), you are ready to go!
 
 ## Step 3: the PR workflow
 In the [PR workflow](https://github.com/robs-tests/user-test-repo/blob/main/.github/workflows/pull_request.yml) I want to verify that:

@@ -27,7 +27,7 @@ I wanted to describe how my flow usually works for creating a [GitHub Actions](h
 I work a lot with GitHub Enterprise server these days, and we have self hosted runners. I wanted to load the number of available runners by trait and alert me when the number of a certain trait is beneath 3. You can call the API at the organization level to retrieve that information: `GET /repos/{owner}/{repo}/actions/runners`.
 
 ## Create a small `github-script` for it to see if this works.
-With the [github-script](https://github.com/actions/github-script) you get an authenticated GitHub client to use that can make calls to the API. Since this is an organization level API, we need to give it an access token for it to use. Since I like to use a GitHub App for that, I use that to get a token an pass it in.
+With the [github-script](https://github.com/actions/github-script) you get an authenticated GitHub client to use that can make calls to the API. Since this is an organization level API, we need to give it an [access token](/blog/2022/01/03/GitHub-Tokens) for it to use. Since I like to use a GitHub App for that, I use that to get a token an pass it in.
 
 ``` yaml
     # example of loading a token from an GitHub App
@@ -109,7 +109,7 @@ We can store the results in a JSON file for example, and pick that up in the nex
 As a final validation I replace the script file in the first step, with a call to this new action. If it still works as expected, it is time for the next step. If not, we can fix it before telling the world about a new action 😉.
 
 ## Publish the action
-Now it is time to publish the action. We can automate almost everything: creating a release from a tag is where it starts. GitHub Actions use Git Tags for the version number. I use a workflow that is triggered whenever I push a new tag to the repo: that will create the release and add the repo into it.
+Now it is time to publish the action. We can automate almost everything: creating a release from a tag is where it starts. GitHub Actions use [Git Tags for the version number](/blog/2022/10/19/How-GitHub-Actions-versioning-works). I use a workflow that is triggered whenever I push a new tag to the repo: that will create the release and add the repo into it.
 
 The only thing is: publishing the action to the marketplace can currently only be done with the UI 😲. There is a checkbox that needs to be set, and that is not available from the API. As a workaround, I create the release from the workflow file, and then push a message into my own Slack channel with a link to the release. I can then follow the link, edit the release and set that checkbox. 
 

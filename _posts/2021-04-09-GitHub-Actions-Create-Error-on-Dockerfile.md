@@ -6,7 +6,7 @@ tags: [GitHub, GitHub Actions, Docker, symlinks]
 description: "Fix the 'unable to prepare context' and symlinks errors when a GitHub Action uses a Dockerfile in a subdirectory: change its line endings from CRLF to LF."
 ---
 
-I was building a new [GitHub Action](https://docs.github.com/en/actions/creating-actions/about-actions) today with a Dockerfile and got a strange error... `unable to prepare context: path "/action" not found.
+I was building a new [GitHub Action](https://docs.github.com/en/actions/creating-actions/about-actions) today [with a Dockerfile](/blog/2021/09/12/GitHub-Actions-container-with-powershell) and got a strange error... `unable to prepare context: path "/action" not found.
 
 
 ![GitHub execution error message](/images/2021/20210409/20210409_01_ErrorMessage.png)

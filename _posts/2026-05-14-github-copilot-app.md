@@ -46,7 +46,7 @@ A tip that's easy to miss: `Ctrl+K` / `Cmd+K` opens a command palette that lets 
 
 <iframe width="900" height="506" src="https://www.youtube.com/embed/v8xa5ZuRlR8" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-To give a sense of boosts this app can give an engineer: you can find my contributions on a page (created with the GitHub Copilot App ofc): [devex-metrics.github.io/devex-metrics](https://devex-metrics.github.io/devex-metrics/) where you can find 368 PR's MERGED in the last 30 days. Just on OSS contributions (mostly my own projects).
+To give a sense of boosts this app can give an engineer: you can find my contributions on a page (created with the GitHub Copilot App ofc): [devex-metrics.github.io/devex-metrics](https://devex-metrics.github.io/devex-metrics/) where you can find 368 PR's MERGED in the last 30 days. Just on OSS contributions ([mostly my own projects](/blog/2026/05/06/OSS-projects)).
 
 In the image below you can find an overview of 2 days of sessions I have worked on with the App (and yes, I still work in the CLI and VS Code as well, although way less, might be only 5% outside of the App).
 

@@ -140,4 +140,6 @@ Overall, most of the initial features are already in, with definitely some diffe
 
 We now have good security features integrated into Azure DevOps, right into the developer experience, which is where this needs to land in my opinion: with the folks who can act on the findings and fix them early on in their process. I hope they integrate the [dependency-review-action](https://github.com/actions/dependency-review-action) equivalent for Azure DevOps next, so developers will also be enabled to stop the leak (of incoming vulnerable dependencies). 
 
+I also wrote about [getting the alerts from GitHub Advanced Security for Azure DevOps](/blog/2023/09/02/Get-alerts-from-GHAzDo), [running CodeQL on self-hosted runners](/blog/2024/01/22/Running-GHAzDO-CodeQL-on-selfhosted-runners), and [my LinkedIn Learning course on this topic](/blog/2023/12/20/GHAzDo-LinkedInLearning).
+
 If you want to know more or have questions, use the comments below!

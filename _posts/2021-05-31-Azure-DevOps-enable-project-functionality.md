@@ -54,3 +54,5 @@ Where featureId from the body needs to match the featureId in the URL (find the 
 
 # Observations
 To bad you cannot pass in these settings through the API when you create a project. At least there is another way to get things working 😄.
+
+I also wrote about [finding the hidden wiki repo in Azure DevOps](/blog/2020/07/14/Missing-wiki-repo-in-Azure-DevOps).

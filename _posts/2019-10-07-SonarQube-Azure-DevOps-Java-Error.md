@@ -6,7 +6,7 @@ tags: [SonarQube, Azure DevOps]
 description: "Fix the SonarQube error 'Project was never analyzed' for a Java project in Azure DevOps by setting the Maven groupId as part of the SonarQube project key."
 ---
 
-Today I was configuring a SonarQube Analysis in [Azure DevOps](https://dev.azure.com) on a Java project. Following the [documentation](https://sonarcloud.io/documentation/analysis/scan/sonarscanner-for-azure-devops/) I still got this error:
+Today I was [configuring a SonarQube Analysis](/blog/2018/10/20/SonarQube-setup) in [Azure DevOps](https://dev.azure.com) on a Java project. Following the [documentation](https://sonarcloud.io/documentation/analysis/scan/sonarscanner-for-azure-devops/) I still got this error:
 ```
 [ERROR] Failed to execute goal org.sonarsource.scanner.maven:sonar-maven-plugin:3.7.0.1746:sonar (default-cli) on project 'prefix-project' Project was never analyzed. A regular analysis is required before a branch analysis -> [Help 1]
 ```

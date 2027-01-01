@@ -21,7 +21,7 @@ Currently, the registry is in Beta, so you'll need to enable the beta feature on
 
 ## Preparing to push image to the registry
 Currently the only way to authenticate with GitHub Container Registry is to use a GitHub [Personal Access Token (PAT)](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token). GitHub already knows this is an issue because the PAT can be used in the entire account it is created and will change that later.
-For now the advisory is to create a specific PAT with only rights to the registry and use that.
+For now the advisory is to [create a specific PAT](/blog/2022/01/03/GitHub-Tokens) with only rights to the registry and use that.
 
 These are the scopes you need to enable for the PAT:
 - read:packages scope to download container images and read their metadata.

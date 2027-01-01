@@ -98,7 +98,7 @@ Just recently I got to order a new one and now I have a [Dell XPS 9700](https://
 I was doubting between a wireless charger to place my phone on and a separate headset stand to place my headset on. I didn't want a separate charging pad on my desk and wanted to stop laying the headset flat on the desk everyday. So this seemed like a good compromise. It works really great! It's a [URGOODS](https://www.bol.com/nl/p/urgoods-headset-stand-koptelefoon-standaard-houder-met-draadloze-oplaad-functie-kabel-organizer/9300000023772597/?s2a=) headset stand.
 
 # Update 2022
-In the beginning of 2022 I started automating some things in my office to have less things to turn on and off 😁. Writing the [repo readme](https://github.com/rajbos/home-automation) with all the setup triggered me to update this post with the new stuff. (Yes, lot's of stuff will turn on and off 'by itself' now).
+In the beginning of 2022 I started [automating some things in my office](/blog/2022/01/17/Automating-my-presence) to have less things to turn on and off 😁. Writing the [repo readme](https://github.com/rajbos/home-automation) with all the setup triggered me to update this post with the new stuff. (Yes, lot's of stuff will turn on and off 'by itself' now).
 
 ![Photo of the current desk setup](/images/2021/20210513/SetupUpdate2022.jpg)
 

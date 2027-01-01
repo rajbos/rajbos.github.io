@@ -103,3 +103,5 @@ RUN apt-get update \
 RUN ["pwsh", "-Command", "install-module -name powershell-yaml -Force -Repository PSGallery"]
 SHELL ["pwsh"]
 ```
+
+I also wrote about [a symlinks error with the Dockerfile of an action](/blog/2021/04/09/GitHub-Actions-Create-Error-on-Dockerfile) and [converting an action from PowerShell to Typescript](/blog/2021/09/12/GitHub-Actions-conversion-from-powershell-to-typescript).

@@ -70,3 +70,5 @@ To be able to use GitHub Actions, you need to have GitHub Connect enabled. This 
 I written about how to use GitHub Actions with a secure setup [here](/blog/2021/12/11/GitHub-Actions-Maturity-Levels) and you can view a recording of my conference session at Code Europe 2022 [here](/blog/2022/05/30/Code-Europe).
 
 You really need to check the actions and vet them, since the security model is based on trust. Read more on the state of the GitHub Actions Marketplace [here](/blog/2022/09/18/Analysing-the-GitHub-marketplace).
+
+I also wrote about [enabling CodeQL on GitHub Enterprise Server](/blog/2023/02/07/Enabling-codeql-on-GitHub-Enterprise-Server).

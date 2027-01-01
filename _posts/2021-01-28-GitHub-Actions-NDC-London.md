@@ -13,7 +13,7 @@ NDC London was a lot of fun! The organizers really went out of their way to enab
 # Presentation
 You can find the presentation on [SlideShare](https://www.slideshare.net/RobBos10/github-actions-security).
 
-Keep note of this page, as I will start adding new blogpost discussion security measures when using GitHub Actions here with the learnings from this session.
+Keep note of this page, as I will start adding new blogpost discussion [security measures when using GitHub Actions](/blog/2021/02/06/GitHub-Actions) here with the learnings from this session.
 
 ![SlideShare image of the presentation](/images/2021/20210128/20210128_01_SlideShare.png)
 

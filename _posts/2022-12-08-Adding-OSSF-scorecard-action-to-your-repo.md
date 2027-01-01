@@ -47,7 +47,7 @@ Even better is that most of these alerts will give you actionable suggestions on
 ![Screenshot of the three options Step Security gives you to improve your workflow](/images/2022/20221208/20221208_02_ImproveWorkflow.png)
 
 ### Restrict permission for the GITHUB_TOKEN
-One of the best practices is to always indicate what permissions you want to allow for the GitHub token that will be used in your workflow. The default setting is to permissive: it is `read` and `write` for everything in your repo. I've been advocating that people always make this read-only at the organization level.
+One of the best practices is to always indicate what permissions you want to allow for the [GitHub token that will be used in your workflow](/blog/2022/01/03/GitHub-Tokens). The default setting is to permissive: it is `read` and `write` for everything in your repo. I've been advocating that people always make this read-only at the organization level.
 
 Since you cannot see what the organization permissions are, it's a best practice to always specify the rights. You can add it to the top of your workflow file:
 

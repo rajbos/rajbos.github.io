@@ -63,3 +63,5 @@ And with that, most of my setup (the new Azure Function and the new node.js app)
 Do be aware that I have enough experience with these topics to both know what to look for, and how to spot / find / debug errors in my code. I'm sure that if I was a beginner, I would have had a lot more questions and would have needed to do a lot more research to get to the same result.
 
 I'm really excited to see what the future holds for Copilot and AI in general. I'm sure it will help me and many others to get more done in less time.
+
+I later made a video series about the [levels of enlightenment with GitHub Copilot](/blog/2024/06/07/GitHub-Copilot-Levels-of-enlightenment).

@@ -25,7 +25,7 @@ You can follow the usual steps from the ARM template: download and install the J
 There are a couple of things that you need to think of when starting an installation yourself. The ARM template is already a great help in it, but you need to think of some other things. Those are mostly client side, so on the Azure DevOps Agent.
 
 ### Bring a valid certificate 
-As noted [before](/blog/2018/08/12/self-signed-certificate-on-sonarqube-server), the template uses a self signed certificate, which will not work with Azure DevOps: the tasks from the marketplace need a valid certificate that it trusts for the connection with the server. Therefore you need to provide a valid certificate and setup a DNS entry to match the URL in the certificate.
+As noted [before](/blog/2018/08/12/self-signed-certificate-on-sonarqube-server), the template uses a self signed certificate, which will not work with Azure DevOps: the tasks from the marketplace need a valid certificate that it trusts for the connection with the server. Therefore you need to [provide a valid certificate](/blog/2019/08/27/LetsEncrypt-Windows) and setup a DNS entry to match the URL in the certificate.
 
 ### Download or install the SonarQube extension
 Go to the [marketplace](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarqube) and download or request installation in your Azure DevOps subscription.
@@ -75,3 +75,5 @@ Several benefits you get this way:
 The biggest benefit is that the App Service already has Java installed! So no more downloading the JRE by hand, installing it manually and starting the SonarQube service by hand! 
 
 Setting up a new SonarQube server this way is a breeze. Updating it should be easier as well and that is the another big plus: you now have the ability to run the installation on a [Deployment Slot](https://docs.microsoft.com/en-us/azure/app-service/deploy-staging-slots?WT.mc_id=AZ-MVP-5003719), let it update the database and then switch to the slot. No manual updating anymore! 
+
+I also wrote about [the settings to change when you host SonarQube on an Azure App Service](/blog/2019/04/29/SonarQube-Azure-Default-Settings).

@@ -64,5 +64,5 @@ This is the section teams ask for most right now:
 - [GitHub Copilot App is now in Technical Preview]({{ "/blog/2026/05/14/github-copilot-app" | absolute_url }})
 
 ### Copilot security and governance research
-- [Running MCP servers securely (research notes)](https://github.com/rajbos/rajbos.github.io/blob/dda323daca33e0def9a88908d0805dd9fbce3787/_posts/2026-03-13-Running-MCP-servers-securily.md)
+- [Running MCP servers securely]({{ "/blog/2026/03/13/running-mcp-servers-securely" | absolute_url }})
 - [Where the GitHub Copilot extension points break governance]({{ "/blog/2026/05/01/Copilot-extension-governance-concerns" | absolute_url }}) — CLI plugins, local extensions, APM, gh skill, MCP servers, and VS Code registries

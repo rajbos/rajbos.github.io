@@ -35,7 +35,7 @@ Although we got a sponsorship from [Microsoft](https://www.microsoft.com), our f
 ## Resources for Azure Subscription 1:
 ![Azure Resources for subscription 1](/images/2019/20190618/2019-06-18_41_Azure.png)
 
-This didn't go as easy as we hoped, luckily we anticipated throttling, availability issues of resources in the Azure regions we needed, etcetera, so we had plenty of time to do so. I will blog about the lessons we learned here separately and update this post with a link to it. Fortunately we had four different Azure Subscriptions to use so we could spread the load!
+This didn't go as easy as we hoped, luckily we anticipated throttling, availability issues of resources in the Azure regions we needed, etcetera, so we had plenty of time to do so. I will blog about the [lessons we learned](/blog/2019/06/23/GDBC-Azure-learnings) here separately and update this post with a link to it. Fortunately we had four different Azure Subscriptions to use so we could spread the load!
 
 As most of our infrastructure got available, we enabled the venue organizers to pick on of the teams available for them and start testing our infrastructure end-to-end with it. We already did that with some specific demo venues, so we got some confidence that this would mostly work. We needed their feedback, specifically because there is no place to test on, then production!
 
@@ -43,7 +43,7 @@ As most of our infrastructure got available, we enabled the venue organizers to 
 On Thursday we had an extra call: around 24 hours before the event would start, so we could cross the t's and dot the last i's. There where some last minute challenges that some of us where facing, like the flaky connection that had issues with the way the Parts Unlimited website now used the connection strings and a call to <!-- markdown-link-check-disable -->[Azure DevOps](https://dev.azure.com) that wasn't tested with 1300 team projects :smile: .<!-- markdown-link-check-enable -->
 
 ## Firewall rules for challenge
-To handle the firewall rules changes I've spend the rest of the evening with [Jakob](https://twitter.com/jakobehn) testing and updating all the SQL servers that we had provisioned so that the challenge could work.
+To handle the [firewall rules](/blog/2020/02/12/Azure-SQL-Database-Firewall) changes I've spend the rest of the evening with [Jakob](https://twitter.com/jakobehn) testing and updating all the SQL servers that we had provisioned so that the challenge could work.
 ![Slack message at 1:15 AM with the SQL server firewall rules, and a later reply that a Stockholm team tested fine](/images/2019/20190618/2019-06-18_03_FlakyConnections.png)
 
 ## More teams needed!

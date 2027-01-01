@@ -45,7 +45,7 @@ Link 👉 [DevOps - Continuous Deployment](/blog/2020/12/31/DevOps-Continuous-De
 This is the first common scenario where both dev and ops have a stake to get things done: operations usually has an interest in checking if things are still working after a deployment and this often is the last step for the developers when they thing their work is complete.
 
 ## Ops - Beginning with monitoring
-Heavily ops driven of course, although (finally) devs are more and more looking at the actual running application to see how things are going. To get more insights, monitoring is an important topic to handle. When devs start to tackle this, they often take a different starting point then someone with an operations background.
+Heavily ops driven of course, although (finally) devs are more and more looking at the actual running application to see how things are going. To get more insights, [monitoring is an important topic to handle](/blog/2018/02/23/DevOps-and-Telemetry-Insights-into-your-application). When devs start to tackle this, they often take a different starting point then someone with an operations background.
 
 ## Ops - Alerting
 When monitoring is setup, it would really help a lot if you also get alerts from your monitoring setup. Often you start here and you get **too many** alerts. Getting this right is hard, yet very important. From alerting you can also start with a good recovery mechanism, like adding playbooks/runbooks to start a recovery procedure (this could even be scaling things up/out).
